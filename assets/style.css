@@ -860,3 +860,40 @@ body.homepage .seha-note{color:#465d73!important}
 body,body.homepage,h1,h2,h3,h4,.brand,.links a,.btn,.eyebrow{
  font-family:Tahoma,Arial,sans-serif!important;
 }
+
+/* Brand refresh: Cytotec / Misoprostol educational reference */
+:root{--brand-ink:#132b3a;--brand-navy:#12384d;--brand-teal:#087e83;--brand-mint:#e9f5f3;--brand-paper:#f7faf9;--brand-line:#dce8e6}
+body.homepage{background:var(--brand-paper);color:var(--brand-ink);font-family:"Tajawal","IBM Plex Sans Arabic",Tahoma,Arial,sans-serif}
+.topbar{background:#102f40!important;color:#e9f5f3!important}
+.header{background:#fff!important;border-bottom:1px solid var(--brand-line)!important;box-shadow:0 4px 18px rgba(19,43,58,.045)!important}
+.brand img{display:none!important}.brand:after{content:"سايتوتك";display:block;color:var(--brand-navy);font-size:1.55rem;font-weight:900;letter-spacing:-.03em}.brand:before{content:"MISOPROSTOL ORAL";display:block;direction:ltr;color:var(--brand-teal);font-size:.62rem;font-weight:800;letter-spacing:.08em;margin-top:25px}
+.links a{color:#284655!important}.links a:hover{color:var(--brand-teal)!important;border-color:var(--brand-teal)!important}
+.homepage-new-hero{background:radial-gradient(circle at 16% 20%,rgba(8,126,131,.10),transparent 30%),linear-gradient(120deg,#f0f7f5 0%,#fff 55%,#e8f3f1 100%)!important;color:var(--brand-ink)!important;padding:clamp(50px,7vw,88px) 0!important}
+.homepage-new-hero:after{background:rgba(8,126,131,.07)!important}
+.homepage-new-hero .eyebrow{border-color:#c6dfdc!important;background:#e7f3f1!important;color:#087e83!important}
+.homepage-new-hero h1{color:#12384d!important;font-size:clamp(34px,4.2vw,54px)!important}
+.homepage-new-hero .hero-lead{color:#405b65!important;line-height:2.05!important}
+.homepage-new-hero .btn.primary{background:#087e83!important;border-color:#087e83!important;color:#fff!important}
+.homepage-new-hero .btn.secondary{background:#fff!important;border-color:#d6e4e1!important;color:#214454!important}
+.homepage-new-hero .hero-note{color:#60757a!important}
+.brand-hero-card{min-height:360px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:24px;padding:34px;border:1px solid #d8e7e3;border-radius:28px;background:linear-gradient(145deg,#fff,#edf6f3);box-shadow:0 22px 60px rgba(24,67,70,.10);text-align:center}
+.brand-orbit{width:min(100%,330px);aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border:1px solid #c8dfda;border-radius:50%;background:radial-gradient(circle,#fff 0 48%,#eff7f4 49% 100%);box-shadow:inset 0 0 0 12px rgba(8,126,131,.035)}
+.brand-pill{padding:7px 14px;border-radius:999px;background:#e3f1ee;color:#087e83;font-size:.72rem;font-weight:900;letter-spacing:.1em;direction:ltr}
+.brand-orbit strong{font-size:clamp(30px,4vw,44px);color:#12384d;font-weight:900}
+.brand-sub{color:#567079;font-weight:700}
+.brand-facts{display:grid;grid-template-columns:1fr 1fr;gap:7px 22px;width:100%;max-width:430px;padding:16px 20px;border-top:1px solid #dce8e6;color:#60757a;font-size:.82rem}
+.brand-facts b{color:#183d4b;text-align:left;direction:ltr}
+.homepage-trust-strip .container{gap:14px}
+.homepage-trust-item{background:#fff!important;border-color:#e0ebe8!important}
+.homepage-trust-item>span:first-child{color:#087e83!important}
+.homepage-feature-section{background:#fff}
+.homepage-feature-section:nth-of-type(even){background:#f5f9f8!important}
+.homepage-feature-card{border-color:#e0eae7!important;border-radius:18px!important;box-shadow:0 8px 24px rgba(24,67,70,.045)!important}
+.homepage-feature-card:hover{box-shadow:0 15px 34px rgba(24,67,70,.09)!important}
+.homepage-feature-card .feature-icon{background:#e6f2ef!important;color:#087e83!important}
+.homepage-feature-card a{color:#087e83!important}
+.homepage-about-teaser{background:linear-gradient(135deg,#f0f7f5,#fff)!important;border-color:#dce8e5!important}
+.footer-reference{background:#102f40!important;border-top:3px solid #087e83!important}
+.footer-reference .footer-disclaimer{background:#183e4e!important;border-color:#31a5a0!important}
+@media(max-width:850px){.brand-hero-card{min-height:300px}.brand-orbit{width:245px}}
+@media(max-width:560px){.brand:after{font-size:1.25rem}.brand:before{font-size:.53rem}.brand-hero-card{padding:22px;min-height:280px}.brand-orbit{width:220px}}
