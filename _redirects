@@ -93,8 +93,6 @@
 # Legacy country and policy aliases that have a current equivalent.
 /bahrain /cytotec-bahrain/ 301
 /qatar /cytotec-qatar/ 301
-/privacy /privacy.html 301
-/medical-disclaimer /medical-disclaimer.html 301
 
 # Normalize observed duplicate directory URLs to their declared trailing-slash canonicals.
 /about /about/ 301
