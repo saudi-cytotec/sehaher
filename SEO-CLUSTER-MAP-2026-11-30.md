@@ -132,3 +132,32 @@ P5 — monitor Search Console by country, query, page, and device after approved
 ## 8. Change-control rule
 
 All implementation remains on the review branch. No merge, production deployment, mass URL creation, canonical change, noindex, or sitemap removal without explicit owner approval.
+
+
+## Search Console evidence added 2026-11-30
+
+Source: connected Google Search Console property for sehaher.com, Web search, last 3 months. These are observed clicks, impressions and average positions, not estimated monthly search volumes.
+
+| Query | Clicks | Impressions | Average position | Observed landing page |
+|---|---:|---:|---:|---|
+| حبوب سايتوتك للبيع في الرياض | 1 | 2 | 6.5 | /articles/art-1787991110851 |
+| حبوب اجهاض سايتوتك | 0 | 1 | 3 | /articles/art-1788036603109 |
+| حبوب اجهاض سايتوتك | 0 | 1 | 6 | /articles/art-1788036278430 |
+| سايتوتيك في السعودية | 2 | 2 | 75 | /articles/art-1787608290963 |
+| ميزوبروستول | 0 | 4 | 52.3 | /misoprostol |
+| ميفيبريستون اقراص | 0 | 1 | 1 | /mifepristone/ |
+| سايتوتك في السعوديه | 2 | 3 | 50 | /articles/art-1787608290963 |
+| سايتوتك السعودية | 0 | 1 | 6 | /sources |
+
+### Actions based on the evidence
+
+1. Do not create a new Riyadh sales page. The query contains purchase intent for a prescription medicine. Keep the site's content educational: medicine identity, official regulatory information, safety, and how to consult a licensed clinician. Do not offer sourcing, sale, or procurement.
+2. Investigate the two pages appearing for “حبوب اجهاض سايتوتك”. They are different URLs and both have only one impression. Review their titles, content overlap, canonical and internal links before deciding whether to consolidate. Do not redirect or delete either based on this tiny sample alone.
+3. Improve the existing /misoprostol/ page as the primary information page for the active ingredient. Explain the generic/brand distinction and link to the official product leaflet and relevant safety page. Avoid duplicating the same topic in another page.
+4. Keep /mifepristone/ as the dedicated information page and review its title/snippet, but do not infer a stable #1 position from one impression.
+5. Resolve URL ownership before editing article pages: Search Console reports landing pages under /articles/art-..., which do not match the static article paths currently visible in this repository's sitemap. Verify whether these are legacy/dynamic routes, redirects, or a separate publishing layer. Do not edit or redirect these paths until their actual source and canonical destinations are confirmed.
+6. Do not generate near-identical city pages. A city page requires distinct, verifiable local health-system information and meaningful user value.
+
+### Data limitations
+
+The sample above is extremely small (1–4 impressions per query in most cases). Treat it as a diagnostic signal only. Reassess after a larger observation window. Search Console average position is not a guaranteed fixed rank and can vary by device, location and query context.
