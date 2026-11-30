@@ -83,3 +83,23 @@
 /articles/art-1788036278430/ /cytotec-saudi-arabia/ 301
 /articles/art-1787167237782 /cytotec-safety/ 301
 /articles/art-1787167237782/ /cytotec-safety/ 301
+# Recovery: legacy article URLs found as 404 in Google Search Console.
+# These destinations preserve the closest safe, general medical-information intent.
+/articles/art-1787339259946 /cytotec-safety/ 301
+/articles/art-1787339259946/ /cytotec-safety/ 301
+/articles/art-1787438833866 /misoprostol-medical-information/ 301
+/articles/art-1787438833866/ /misoprostol-medical-information/ 301
+
+# Legacy country and policy aliases that have a current equivalent.
+/bahrain /cytotec-bahrain/ 301
+/qatar /cytotec-qatar/ 301
+/privacy /privacy.html 301
+/medical-disclaimer /medical-disclaimer.html 301
+
+# Normalize observed duplicate directory URLs to their declared trailing-slash canonicals.
+/about /about/ 301
+/articles /articles/ 301
+/contact /contact/ 301
+/cytotec /cytotec/ 301
+/misoprostol /misoprostol/ 301
+
