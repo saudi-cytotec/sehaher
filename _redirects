@@ -103,6 +103,6 @@
 
 # Canonicalize legacy article URLs missing their trailing slash.
 # These paths have a live article directory as the canonical destination.
- /articles/delayed-period-causes /articles/delayed-period-causes/ 301
+/articles/delayed-period-causes /articles/delayed-period-causes/ 301
 /articles/ectopic-pregnancy-warning-signs /articles/ectopic-pregnancy-warning-signs/ 301
 /articles/pregnancy-symptoms-after-marriage-week-bride /articles/pregnancy-symptoms-after-marriage-week-bride/ 301
