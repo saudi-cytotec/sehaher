@@ -897,3 +897,29 @@ body.homepage{background:var(--brand-paper);color:var(--brand-ink);font-family:"
 .footer-reference .footer-disclaimer{background:#183e4e!important;border-color:#31a5a0!important}
 @media(max-width:850px){.brand-hero-card{min-height:300px}.brand-orbit{width:245px}}
 @media(max-width:560px){.brand:after{font-size:1.25rem}.brand:before{font-size:.53rem}.brand-hero-card{padding:22px;min-height:280px}.brand-orbit{width:220px}}
+
+/* Unified sitewide visual language for Cytotec / Misoprostol guide */
+:root{--brand-ink:#183542;--brand-navy:#12384d;--brand-teal:#087e83;--brand-mint:#e9f5f3;--brand-paper:#f7faf9;--brand-line:#dce8e6}
+body{font-family:"Tajawal","IBM Plex Sans Arabic",Tahoma,Arial,sans-serif!important;color:var(--brand-ink)!important;background:#fff}
+h1,h2,h3,h4{color:var(--brand-navy)}
+a{color:var(--brand-teal)}
+.topbar{background:#102f40!important;color:#eff8f5!important}
+.topbar-inner span:first-child{font-weight:900}
+.header{background:#fff!important;border-bottom:1px solid var(--brand-line)!important;box-shadow:0 4px 18px rgba(19,43,58,.045)!important}
+.brand img{display:none!important}
+.brand:after{content:"سايتوتك";display:block;color:var(--brand-navy);font-size:1.45rem;font-weight:900;letter-spacing:-.03em}
+.brand:before{content:"MISOPROSTOL ORAL";display:block;direction:ltr;color:var(--brand-teal);font-size:.58rem;font-weight:900;letter-spacing:.08em;margin-top:24px}
+.links a{color:#284655!important}
+.links a:hover,.links a:focus-visible{color:var(--brand-teal)!important;border-color:var(--brand-teal)!important}
+.article{border-color:var(--brand-line)!important;border-radius:20px!important;box-shadow:0 10px 34px rgba(24,67,70,.055)!important}
+.article h1,.article h2,.article h3{color:var(--brand-navy)!important}
+.notice{border-color:var(--brand-teal)!important;background:#eff7f5!important;color:#34545c!important}
+.btn.primary,.links .nav-cta{background:var(--brand-teal)!important;border-color:var(--brand-teal)!important;color:#fff!important}
+.product-card,.step,.grid>.card,.article-library .card{border-color:var(--brand-line)!important;border-radius:18px!important;box-shadow:0 8px 24px rgba(24,67,70,.045)!important}
+.footer,.footer-reference{background:#102f40!important;border-top:3px solid var(--brand-teal)!important}
+.footer-reference .footer-disclaimer{background:#183e4e!important;border-color:#31a5a0!important}
+.footer-reference .footer-brand-row img{display:none!important}
+.footer-reference .footer-brand-name:before{content:"سايتوتك | ميزوبروستول";display:block;color:#fff}
+.footer-reference .footer-brand-name{font-size:0!important}
+.whatsapp,.whatsapp-float,.sehaher-whatsapp-float{display:none!important}
+@media(max-width:600px){.brand:after{font-size:1.22rem}.brand:before{font-size:.52rem}}
