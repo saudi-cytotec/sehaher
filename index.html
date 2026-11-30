@@ -45,7 +45,13 @@
 @media(max-width:800px){.seha-intro-grid,.seha-safety-grid{grid-template-columns:1fr}.seha-image-grid{grid-template-columns:1fr 1fr}.seha-country-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.seha-doctor-cta{display:block}.seha-doctor-cta .seha-wa{margin-top:18px}}
 @media(max-width:520px){.seha-image-grid{grid-template-columns:1fr}.seha-image-card img{height:220px}}
 </style>
-<meta name="twitter:image:alt" content="دليل صحة المرأة والحمل والأدوية"></head>
+<meta name="twitter:image:alt" content="دليل صحة المرأة والحمل والأدوية"><style>
+.homepage-new-hero .brand-hero-card{min-height:0;padding:0;border:0;border-radius:24px;background:transparent;box-shadow:none}
+.homepage-new-hero .brand-hero-picture{display:block;width:100%;overflow:hidden;border-radius:24px;border:1px solid rgba(255,255,255,.18);box-shadow:0 26px 70px rgba(0,0,0,.25);background:#0b3151}
+.homepage-new-hero .brand-hero-image{display:block;width:100%;max-width:none;height:auto;max-height:none;object-fit:contain;margin:0;border-radius:24px}
+@media(max-width:700px){.homepage-new-hero .brand-hero-picture{border-radius:18px}.homepage-new-hero .brand-hero-image{border-radius:18px}}
+</style>
+</head>
 <body class="homepage">
 <div class="topbar"><div class="container topbar-inner"><span>سايتوتك | الدليل الطبي العربي لميزوبروستول</span><span>معلومات دوائية وتوعية صحية بمصادر موثوقة</span></div></div>
 <header class="header"><div class="container nav">
@@ -67,10 +73,12 @@
 </div>
 <p class="hero-note">المحتوى للتثقيف العام ولا يقدم تشخيصًا أو وصفة فردية أو تعليمات لاستخدام الأدوية ذاتيًا. القرارات الصحية تُناقش مع مقدم رعاية مرخص.</p>
 </div>
-<div class="hero-visual"><div class="brand-hero-card" aria-label="هوية الدليل">
-  <img class="brand-hero-image" src="/assets/معلومات-عن-ميزوبروستول.webp" alt="رسم معلوماتي عن ميزوبروستول Misoprostol ضمن دليل سايتوتك الطبي" width="900" height="600" fetchpriority="high" decoding="async"><div class="brand-orbit"><span class="brand-pill">MISOPROSTOL ORAL</span><strong>ميزوبروستول</strong><span class="brand-sub">سايتوتك · معلومات دوائية</span></div>
-  <div class="brand-facts"><span>المادة الفعالة</span><b>Misoprostol</b><span>محتوى تثقيفي عربي</span><b>سلامة · مصادر · توعية</b></div>
-</div></div>
+<div class="hero-visual">
+  <picture class="brand-hero-picture">
+    <source media="(max-width: 700px)" srcset="/assets/homepage-banner-mobile-768.webp" type="image/webp">
+    <img class="brand-hero-image" src="/assets/homepage-banner-desktop-1366.webp" alt="صورة توعوية لدليل سايتوتك وميزوبروستول والمعلومات الدوائية" width="1366" height="768" fetchpriority="high" decoding="async">
+  </picture>
+</div>
 </div>
 </section>
 <section class="homepage-trust-strip" aria-label="مبادئ المحتوى">
