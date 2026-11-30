@@ -928,3 +928,10 @@ a{color:var(--brand-teal)}
 .brand span{display:none!important}
 body:not(.homepage) .topbar .container{font-size:0!important}
 body:not(.homepage) .topbar .container:after{content:"سايتوتك | ميزوبروستول · دليل طبي عربي";font-size:13px!important;font-weight:800;letter-spacing:0}
+
+/* Existing-media editorial treatment */
+.brand-hero-image{display:block;width:min(100%,520px);height:auto;max-height:340px;object-fit:contain;border-radius:22px;filter:drop-shadow(0 18px 28px rgba(18,56,77,.12));margin:0 auto 18px}
+.page-feature-image{margin:0 0 28px;padding:14px;border:1px solid #dce8e6;border-radius:22px;background:linear-gradient(145deg,#fff,#f2f8f6);box-shadow:0 12px 34px rgba(18,56,77,.06)}
+.page-feature-image img{display:block;width:100%;max-width:760px;height:auto;max-height:460px;object-fit:contain;margin:auto;border-radius:14px}
+.page-feature-image figcaption{max-width:760px;margin:10px auto 0;color:#647b80;font-size:.85rem;line-height:1.8;text-align:center}
+@media(max-width:600px){.brand-hero-image{max-height:230px;border-radius:16px}.page-feature-image{padding:9px;border-radius:16px}}
