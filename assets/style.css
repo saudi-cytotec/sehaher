@@ -923,3 +923,8 @@ a{color:var(--brand-teal)}
 .footer-reference .footer-brand-name{font-size:0!important}
 .whatsapp,.whatsapp-float,.sehaher-whatsapp-float{display:none!important}
 @media(max-width:600px){.brand:after{font-size:1.22rem}.brand:before{font-size:.52rem}}
+
+/* Replace legacy text-only brand fragments on every static page */
+.brand span{display:none!important}
+body:not(.homepage) .topbar .container{font-size:0!important}
+body:not(.homepage) .topbar .container:after{content:"سايتوتك | ميزوبروستول · دليل طبي عربي";font-size:13px!important;font-weight:800;letter-spacing:0}
