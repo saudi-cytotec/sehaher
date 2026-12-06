@@ -106,3 +106,16 @@
 /articles/delayed-period-causes /articles/delayed-period-causes/ 301
 /articles/ectopic-pregnancy-warning-signs /articles/ectopic-pregnancy-warning-signs/ 301
 /articles/pregnancy-symptoms-after-marriage-week-bride /articles/pregnancy-symptoms-after-marriage-week-bride/ 301
+# GSC 404 recovery: legacy country and health-topic aliases with a live, closely matching destination.
+/uae/cytotec /cytotec-uae/ 301
+/bahrain/cytotec /cytotec-bahrain/ 301
+/qatar/cytotec /cytotec-qatar/ 301
+/saudi-arabia/cytotec /cytotec-saudi-arabia/ 301
+/kuwait/cytotec /cytotec-kuwait/ 301
+/uae/abortion-medications /cytotec-uae/ 301
+/kuwait/abortion-medications /cytotec-kuwait/ 301
+/qatar/abortion-medications /cytotec-qatar/ 301
+/ectopic-pregnancy /pregnancy/ectopic-pregnancy-warning-signs/ 301
+/pregnancy-test /pregnancy/home-test/ 301
+/ultrasound /articles/gestational-sac-and-fetal-sex/ 301
+/regions /gulf-medication-information/ 301
