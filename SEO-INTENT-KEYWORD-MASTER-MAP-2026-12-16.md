@@ -329,3 +329,15 @@ These references support descriptions of the regulatory bodies and processes onl
 - [ ] Connect Search Console when account access is restored; query-level cannibalization remains unverified.
 - [ ] Run a build/link/HTML QA against the deployed preview or local build environment.
 - [ ] Obtain owner approval before production merge/deploy or indexing/URL changes.
+
+
+### Asset and template QA note
+
+- Preserved the existing logo and the Bahrain hero image.
+- Kuwait and Qatar pages retain the existing Gulf information social-card image.
+- The Oman page referenced an image filename that is not present in the repository. Replaced that broken reference with the existing `/assets/معلومات-الأدوية-في-دول-الخليج.webp` asset.
+- Verified the referenced binary assets exist in the branch using GitHub's base64 content endpoint.
+- Confirmed each of the six country pages has one H1 and a canonical link.
+- `robots.txt`, `_redirects`, `sitemap.xml`, sitewide WhatsApp configuration, logo files, DNS, and production deployment were not changed.
+- The current full-domain OpenSEO audit was rerun after the first content pass but remains capped at 50 pages on the connected Free plan; it completed with `crawl-page-limit`. It does not test the unpublished branch edits because the branch is not deployed.
+
