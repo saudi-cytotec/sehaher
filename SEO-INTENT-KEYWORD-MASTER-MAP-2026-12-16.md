@@ -500,7 +500,7 @@ During 2026-10-01 through 2026-12-13, Search Console associated broad queries su
 - Homepage title, meta description, Open Graph site identity, structured-data names, visible H1, hero text, and footer now use the approved brand **صحة المرأة الخليجية** while retaining sehaher.com.
 - The homepage's ectopic-pregnancy card now links to the general ectopic-pregnancy warning-signs page rather than the Cytotec-specific misconception page.
 - The new herbal-risk article is added to the article library and sitemap.
-- No existing URL was deleted or renamed. No existing canonical, robots rule, legacy redirect, image file, WhatsApp destination, phone number, or Cloudflare setting was changed.
+- No existing URL was deleted or renamed. No canonical, robots rule, legacy redirect, WhatsApp destination, phone number, or Cloudflare setting was changed. The existing photographic/logo file was preserved; only the text-based social preview asset `assets/brand-social-card.svg` was updated to display the approved brand.
 - Changes are committed only to branch seo/gulf-womens-health-master-map-2026-12-16; they are not merged or deployed to production.
 
 
@@ -521,5 +521,10 @@ The URL /pregnancy/ previously used the same broad early-pregnancy-symptom title
 
 ### Legacy redirect reconciliation
 
-The current repository's _redirects file already contains explicit 301 rules for several old /articles/art-* URLs. The Search Console inspection timestamps for some 404 results (for example, 2026-10-16) predate the latest repository redirect state. Therefore those 404 verdicts must not be reported as proof that the current production redirect is broken. After deployment, re-inspect each exact URL and verify the live response and Google-selected canonical. The current redirect file maps the sampled URLs to country, safety, or ingredient information; review destination relevance before changing any rule.
+The current repository's _redirects file already contains explicit 301 rules for several old /articles/art-* URLs. The Search Console inspection timestamps for some 404 results (for example, 2026-10-16) predate the latest repository redirect state. Therefore those 404 verdicts must not be reported as proof that the current production redirect is broken. The current `_redirects` file already contains explicit rules for several sampled URLs: `art-1787162759904` and `art-1787639358807` to `/cytotec-saudi-arabia/`; `art-1787167237782` and `art-1787339259946` to `/cytotec-safety/`; `art-1787438833866` to `/misoprostol-medical-information/`; and `art-1787406335293` to `/cytotec-prescription-status/`. The GSC inspection for the latter was last crawled 2026-10-07 and reported an older canonical destination, so verify the live redirect and canonical after deployment. There are no current rules in the inspected file for `art-1787299480443` and `art-1787439126574`. After deployment, re-inspect each exact URL and verify the live response and Google-selected canonical. Review destination relevance before changing any existing rule.
 
+
+
+### Reconciliation note — legacy redirects
+
+Search Console's URL Inspection is a snapshot from the last Google crawl, not a live HTTP test. The repository's current `_redirects` file contains later 301 mappings for several URLs that Google had reported as 404 in October/November. Do not make another redirect based only on those stale 404 labels. First verify the deployed Cloudflare response, then request/await Google recrawl. The remaining unmatched legacy URLs need original-content recovery before a redirect decision.
