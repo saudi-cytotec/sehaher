@@ -151,3 +151,62 @@ For every page retained:
 - Google Search Central: canonicalization is a hint; Google may select a different canonical when pages are substantially similar.
 
 This document is a site-architecture and content-quality plan, not medical, legal, or regulatory advice. It does not establish that any medicine is registered, available, or lawfully dispensable in any country.
+
+
+## 10. Live crawl snapshot — 2026-12-16
+
+Source: OpenSEO project crawl for `https://sehaher.com/`, audit `1c2c4dcf-8f5f-485f-9b2e-83b59ac3dc87`, completed 2026-12-16. This is a crawler snapshot, not Google Search Console data.
+
+- 50 pages crawled; the crawler reported 29 additional URLs not crawled because the 50-page cap was reached.
+- The only issue row reported was `crawl-page-limit`. This means no other issue was detected within the 50-page sample; it does not certify the remaining 29 URLs.
+- All returned pages in this sample had HTTP 200, one H1, a title, a meta description, and were marked indexable by the crawler.
+- The crawl showed no missing image alt text in the sampled pages.
+- Response times in the sample were generally fast (roughly 33–182 ms).
+
+### Sampled content gaps by word count
+
+| URL | Words | Observation | Priority |
+|---|---:|---|---|
+| `/misoprostol-medical-information/` | 191 | Very short and overlaps the primary `/misoprostol/` page (2,112 words) | P1: decide whether to remove distinct content, rewrite as a genuinely separate subtopic, or consolidate after evidence |
+| `/medicine-authenticity-and-safety/` | 198 | Thin for a trust/safety topic | P1: add source-led verification steps and local registry links |
+| `/cytotec-vs-misoprostol/` | 223 | Short clarification page | P2: keep concise if it answers only the brand-vs-ingredient question; avoid padding |
+| `/gulf-medication-information/` | 254 | Thin geographic navigation hub | P1: make it a useful index with six country summaries and official authority links |
+| `/cytotec-safety/` | 272 | Thin safety page; potential overlap with side-effects page | P1: define safety/precautions/urgent care scope |
+| `/cytotec-prescription-status/` | 363 | Short general regulatory page | P1: distinguish general verification steps from country-specific legal conclusions |
+| `/cytotec-200/` | 364 | Short product-label literacy page | P2: expand only with verified label/registration facts; no self-use instructions |
+| `/cytotec-uses/` | 406 | Short medical-use page | P1: require official product-label references and qualified medical review |
+| `/cytotec-side-effects/` | 405 | Short safety page | P1: source-led side-effect and urgent-care distinctions; avoid duplicating `/cytotec-safety/` |
+
+Word count is a diagnostic, not a ranking target. The appropriate fix may be a concise page with a precise purpose rather than adding generic text.
+
+### Observed country page sample
+
+| Country URL | Words | Crawled status |
+|---|---:|---|
+| `/cytotec-saudi-arabia/` | 1,543 | 200 / indexable |
+| `/cytotec-uae/` | 1,378 | 200 / indexable |
+| `/cytotec-kuwait/` | 1,662 | 200 / indexable |
+| `/cytotec-bahrain/` | 1,290 | 200 / indexable |
+| `/cytotec-qatar/` | 1,618 | 200 / indexable |
+| `/cytotec-oman/` | 1,601 | 200 / indexable |
+
+The country pages have separate URLs and titles, but their repeated page patterns mean that word count alone cannot prove uniqueness. The next pass must compare country-specific official sources, local regulatory statements, unique headings, and paragraph-level similarity. Do not create new city pages from these counts.
+
+### Search Console connection limitation
+
+The OpenSEO project context currently reports:
+- Google Search Console: **not connected**
+- Google Analytics: **not connected**
+- No saved reports in this OpenSEO project.
+
+Therefore, query-to-page cannibalization cannot yet be confirmed from current first-party performance data. The earlier Search Console samples in historical planning documents are dated and small; they are not a substitute for a current query-page export. Connect the correct SehaHer Search Console property in the OpenSEO project before making merge, redirect, canonical, or noindex decisions.
+
+### Updated implementation gate
+
+- [x] Create master intent/keyword ownership map on review branch.
+- [x] Inspect current sitemap and redirects.
+- [x] Read the latest available 50-page crawl and record its cap.
+- [ ] Crawl/review the remaining 29 discovered URLs.
+- [ ] Connect GSC and retrieve query + page data for 3 months and 28 days.
+- [ ] Compare repeated content across all six country hubs.
+- [ ] Only then prepare a page-by-page edit plan and request approval for any consequential URL/indexing changes.
