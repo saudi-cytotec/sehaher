@@ -1,6 +1,6 @@
 # SehaHer — Master Keyword & Search-Intent Map
 **Date:** 2026-12-16  
-**Branch:** review/nahdi-neutral-content-2026-12-16  
+**Branch:** seo/gulf-womens-health-master-map-2026-12-16  
 **Status:** Review deliverable only. No production merge or deployment.
 
 ## Executive decision
@@ -416,3 +416,48 @@ The six existing country pages are the sole country-level owners for neutral med
 - No price, stock, sales, WhatsApp, delivery, or without-prescription keyword targeting was added. Existing commercial UI and contact elements were not edited in this metadata pass.
 - No URL, canonical, robots, sitemap, image, button, WhatsApp number/link, or price content was changed. No production deployment.
 
+
+
+## 11. Historical performance comparison — recovery baseline (2026-12-16)
+
+### Search Console benchmark
+Source: connected Google Search Console property `sc-domain:sehaher.com`; Web search type; finalized data. The available high-visibility window begins on 2026-08-19.
+
+| Period | Clicks | Impressions | Interpretation |
+|---|---:|---:|---|
+| 2026-08-19 to 2026-08-31 | 26 | 718 | Best clearly observed visibility window in the available series |
+| September 2026 | 6 | 238 | Sharp decline from the August window |
+| October 2026 | 9 | 20 | Very low impressions despite a few clicks |
+| November 2026 | 3 | 41 | Partial recovery from October, still far below August |
+| 2026-12-01 to 2026-12-13 | 1 | 31 | Low visibility continues; period is incomplete |
+
+August daily data show the site had 718 impressions and 26 clicks from August 19–31. The average position moved from 4.3 on August 19 to 28.3 on August 31; September 1 had 38 impressions, 3 clicks, and an average position of 51.2. These are property-level daily averages, not a single keyword's fixed rank.
+
+### What the peak-period query/page rows reveal
+- The August query/page export contains 136 rows. Several high-level query families were distributed across many old dynamic URLs such as `/articles/art-1787608290963`, `/articles/art-1787991110851`, and other `/articles/art-...` paths.
+- The query family `حبوب الاجهاض الرياض` appeared across numerous different `/articles/art-...` URLs and even the homepage. This is a strong cannibalization / URL-ownership warning, not a reason to recreate those pages.
+- `سايتوتك في السعوديه` and `سايتوتيك في السعودية` appeared on the same legacy dynamic URL `/articles/art-1787608290963`; spelling variants should remain one keyword family and one safe informational owner.
+- The old dynamic URLs are not listed in the current sitemap. Some legacy URL inspections were previously reported as 404, but each URL must be checked individually before a redirect is selected.
+- Queries with explicit buying or sourcing language are not targets for purchase funnels, stock claims, WhatsApp ordering, or city doorway pages. Preserve their presence only as diagnostic evidence of what people search for; answer with neutral safety and official-regulatory information.
+
+### Code comparison available
+The accessible comparison snapshot at commit `46a4c7e` (November 2026 reference, not the August peak itself) versus current `main` shows 132 commits ahead and a broad change set. Notable differences include:
+- The homepage changed substantially: 111 additions and 104 deletions. The older version used a Gulf medicine-information title and a broader H1 mentioning Cytotec, spelling variants, and abortion-pill information; the current homepage title/H1 narrowed to Cytotec/Misoprostol information.
+- Current main added pregnancy symptom, delayed-period, ectopic-pregnancy, medication-safety and pharmacy-information content.
+- The current `_redirects` file added 88 lines relative to that November reference, and the current sitemap now lists 61 URLs rather than the 39 in that reference. Legacy city URLs are redirected and absent from the current sitemap.
+- This comparison does not establish that any one code change caused the August-to-September Search Console decline. The November commit is a later code snapshot, and the available evidence does not yet identify the exact August production commit or deployment.
+
+### Recovery implementation priorities
+1. Preserve all current canonical URLs, assets, logos, existing contact details and WhatsApp destinations.
+2. Re-establish the approved site identity **صحة المرأة الخليجية** on the homepage title, description, structured data, visible H1 and footer, while retaining SehaHer.com.
+3. Assign one owner URL to each search intent; do not create spelling-variant or city-duplicate pages.
+4. Investigate old `/articles/art-...` landing URLs from the August Search Console export. Map each to its actual old content and current relevant destination before implementing any 301.
+5. Fix the homepage ectopic-pregnancy link so it points to the general ectopic-pregnancy warning-signs owner, not the medicine-specific misconception page.
+6. Add a dedicated educational article for the search intent about herbs and pregnancy risks; do not publish recipes, doses, or instructions for inducing miscarriage.
+7. Compare GSC query-page rows and page indexing after deployment. The August baseline is the recovery target, not a guarantee of future results.
+
+### Evidence limitations
+- Search Console query rows are actual impressions and clicks, not monthly search-volume estimates.
+- The high-visibility period starts on August 19 in the available daily series; no inference is made about August 1–18.
+- A crawler or code diff cannot prove the cause of ranking loss. Exact production deployment dates, server logs, historical URL status, index coverage, and query/page changes are still needed.
+- No merge or production deployment is performed by this branch update.
