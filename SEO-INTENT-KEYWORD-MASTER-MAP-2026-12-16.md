@@ -230,3 +230,48 @@ A local text comparison was run against the six country HTML files on this branc
 The Kuwait and Qatar pair also contains multiple exactly repeated long paragraphs, not merely shared navigation. Examples include the same generic copy on result-page reliability, medicine verification, urgent-care guidance, pharmacy/contact limitations, and FAQ answers. Some shared safety language is appropriate, but repeated long explanatory blocks weaken country-specific value.
 
 **Action:** rewrite the Kuwait and Qatar pages as separate local resources. Retain a brief shared safety notice if needed, but replace repeated body sections with unique, verified local material: the responsible authority, exact official registry or circular, what that source does and does not establish, the local complaint/verification pathway, and the date checked. Do not add city pages or procurement CTAs. Review Bahrain/Oman next. This is an editorial priority, not a decision to merge country URLs.
+
+
+## 11. Content implementation completed on review branch — 2026-12-16
+
+Three existing pages were rewritten in the review branch only:
+
+1. `/cytotec-price-availability/`
+   - Repositioned from price/stock and WhatsApp inquiry intent to neutral product-registration and regulatory-verification information.
+   - Removed the page-specific WhatsApp purchase/availability CTA and all claims that an inquiry could provide price or stock.
+   - Preserved the existing URL, canonical, site logo, shared stylesheet, and page identity assets.
+   - No sitewide phone number, WhatsApp configuration, DNS, robots, or sitemap files were changed.
+
+2. `/cytotec-kuwait/`
+   - Rewritten around Kuwait's Ministry of Health and the published pharmaceutical product-registration requirements.
+   - Explains the difference between the general registration framework and proof of registration for a specific product.
+   - Links to the official Ministry of Health and its published registration documents.
+   - Does not claim that Cytotec or a similar product is currently registered, available, or dispensable in Kuwait.
+
+3. `/cytotec-qatar/`
+   - Rewritten around Qatar's Ministry of Public Health, Department of Pharmacy and Drug Control, and Department of Healthcare Professions.
+   - Adds the official DHP/2025/04 circular (24 April 2025) as a source about licensing and regulated pharmacy practice.
+   - Separates practitioner licensing from product registration; the circular is not presented as proof of registration for a specific medicine.
+
+### Before/after similarity check
+
+The same local five-word-shingle comparison was repeated after the Kuwait and Qatar rewrites:
+
+- Kuwait vs Qatar: **68.1% → 5.7%**
+- Kuwait vs UAE: 12.9% → 0.5%
+- Kuwait vs Bahrain: 36.7% → 0.5%
+- Kuwait vs Oman: 34.9% → 0.5%
+- Qatar vs UAE: 12.3% → 0.3%
+- Qatar vs Bahrain: 37.7% → 0.3%
+- Qatar vs Oman: 36.4% → 0.3%
+
+The comparison is a local diagnostic, not a Google duplicate-content score. The sharp reduction confirms that the repeated Kuwait/Qatar body copy was removed. Bahrain/Oman remain the next pair to review (38.3%).
+
+The rewritten Kuwait and Qatar pages are shorter (625 and 609 extracted words respectively). This is intentional: they now focus on country-specific regulatory information rather than repeated generic paragraphs. Add further copy only when supported by additional official local material.
+
+### Release status
+
+- All three edits are committed to `review/nahdi-neutral-content-2026-12-16`.
+- No production merge, deployment, URL change, canonical change, robots change, sitemap change, image change, or sitewide WhatsApp/DNS change was made.
+- The legacy `/cytotec-price-availability/` slug remains unchanged pending a later indexing decision based on first-party performance data.
+- Google Search Console remains unconnected. Do not infer query rankings, clicks, CTR, or actual cannibalization from the crawler or text-similarity check.
