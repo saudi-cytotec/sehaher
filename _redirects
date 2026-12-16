@@ -71,8 +71,8 @@
 # Preserve high-value legacy article URLs with a single-hop 301 to the closest current information page.
 /articles/art-1787608290963 /cytotec-saudi-arabia/ 301
 /articles/art-1787608290963/ /cytotec-saudi-arabia/ 301
-/articles/art-1787406335293 /cytotec-prescription-status/ 301
-/articles/art-1787406335293/ /cytotec-prescription-status/ 301
+/articles/art-1787406335293 /cytotec-saudi-arabia/ 301
+/articles/art-1787406335293/ /cytotec-saudi-arabia/ 301
 /articles/art-1787162759904 /cytotec-saudi-arabia/ 301
 /articles/art-1787162759904/ /cytotec-saudi-arabia/ 301
 /articles/art-1787267412626 /cytotec-saudi-arabia/ 301
@@ -81,12 +81,12 @@
 /articles/art-1787639358807/ /cytotec-saudi-arabia/ 301
 /articles/art-1788036278430 /cytotec-saudi-arabia/ 301
 /articles/art-1788036278430/ /cytotec-saudi-arabia/ 301
-/articles/art-1787167237782 /cytotec-safety/ 301
-/articles/art-1787167237782/ /cytotec-safety/ 301
+/articles/art-1787167237782 /gulf-medication-information/ 301
+/articles/art-1787167237782/ /gulf-medication-information/ 301
 # Recovery: legacy article URLs found as 404 in Google Search Console.
 # These destinations preserve the closest safe, general medical-information intent.
-/articles/art-1787339259946 /cytotec-safety/ 301
-/articles/art-1787339259946/ /cytotec-safety/ 301
+/articles/art-1787339259946 /cytotec-saudi-arabia/ 301
+/articles/art-1787339259946/ /cytotec-saudi-arabia/ 301
 /articles/art-1787438833866 /misoprostol-medical-information/ 301
 /articles/art-1787438833866/ /misoprostol-medical-information/ 301
 

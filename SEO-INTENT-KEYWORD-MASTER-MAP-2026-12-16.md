@@ -1,6 +1,6 @@
 # SehaHer — Master Keyword & Search-Intent Map
 **Date:** 2026-12-16  
-**Branch:** review/nahdi-neutral-content-2026-12-16  
+**Branch:** seo/gulf-womens-health-master-map-2026-12-16  
 **Status:** Review deliverable only. No production merge or deployment.
 
 ## Executive decision
@@ -416,3 +416,163 @@ The six existing country pages are the sole country-level owners for neutral med
 - No price, stock, sales, WhatsApp, delivery, or without-prescription keyword targeting was added. Existing commercial UI and contact elements were not edited in this metadata pass.
 - No URL, canonical, robots, sitemap, image, button, WhatsApp number/link, or price content was changed. No production deployment.
 
+
+
+## 14. Historical performance comparison — recovery baseline (2026-12-16)
+
+### Search Console benchmark
+Source: connected Google Search Console property `sc-domain:sehaher.com`; Web search type; finalized data. The available high-visibility window begins on 2026-08-19.
+
+| Period | Clicks | Impressions | Interpretation |
+|---|---:|---:|---|
+| 2026-08-19 to 2026-08-31 | 26 | 718 | Best clearly observed visibility window in the available series |
+| September 2026 | 6 | 238 | Sharp decline from the August window |
+| October 2026 | 9 | 20 | Very low impressions despite a few clicks |
+| November 2026 | 3 | 41 | Partial recovery from October, still far below August |
+| 2026-12-01 to 2026-12-13 | 1 | 31 | Low visibility continues; period is incomplete |
+
+August daily data show the site had 718 impressions and 26 clicks from August 19–31. The average position moved from 4.3 on August 19 to 28.3 on August 31; September 1 had 38 impressions, 3 clicks, and an average position of 51.2. These are property-level daily averages, not a single keyword's fixed rank.
+
+### What the peak-period query/page rows reveal
+- The August query/page export contains 136 rows. Several high-level query families were distributed across many old dynamic URLs such as `/articles/art-1787608290963`, `/articles/art-1787991110851`, and other `/articles/art-...` paths.
+- The query family `حبوب الاجهاض الرياض` appeared across numerous different `/articles/art-...` URLs and even the homepage. This is a strong cannibalization / URL-ownership warning, not a reason to recreate those pages.
+- `سايتوتك في السعوديه` and `سايتوتيك في السعودية` appeared on the same legacy dynamic URL `/articles/art-1787608290963`; spelling variants should remain one keyword family and one safe informational owner.
+- The old dynamic URLs are not listed in the current sitemap. Some legacy URL inspections were previously reported as 404, but each URL must be checked individually before a redirect is selected.
+- Queries with explicit buying or sourcing language are not targets for purchase funnels, stock claims, WhatsApp ordering, or city doorway pages. Preserve their presence only as diagnostic evidence of what people search for; answer with neutral safety and official-regulatory information.
+
+### Code comparison available
+The accessible comparison snapshot at commit `46a4c7e` (November 2026 reference, not the August peak itself) versus current `main` shows 132 commits ahead and a broad change set. Notable differences include:
+- The homepage changed substantially: 111 additions and 104 deletions. The older version used a Gulf medicine-information title and a broader H1 mentioning Cytotec, spelling variants, and abortion-pill information; the current homepage title/H1 narrowed to Cytotec/Misoprostol information.
+- Current main added pregnancy symptom, delayed-period, ectopic-pregnancy, medication-safety and pharmacy-information content.
+- The current `_redirects` file added 88 lines relative to that November reference, and the current sitemap now lists 61 URLs rather than the 39 in that reference. Legacy city URLs are redirected and absent from the current sitemap.
+- This comparison does not establish that any one code change caused the August-to-September Search Console decline. The November commit is a later code snapshot, and the available evidence does not yet identify the exact August production commit or deployment.
+
+### Recovery implementation priorities
+1. Preserve all current canonical URLs, assets, logos, existing contact details and WhatsApp destinations.
+2. Re-establish the approved site identity **صحة المرأة الخليجية** on the homepage title, description, structured data, visible H1 and footer, while retaining SehaHer.com.
+3. Assign one owner URL to each search intent; do not create spelling-variant or city-duplicate pages.
+4. Investigate old `/articles/art-...` landing URLs from the August Search Console export. Map each to its actual old content and current relevant destination before implementing any 301.
+5. Fix the homepage ectopic-pregnancy link so it points to the general ectopic-pregnancy warning-signs owner, not the medicine-specific misconception page.
+6. Add a dedicated educational article for the search intent about herbs and pregnancy risks; do not publish recipes, doses, or instructions for inducing miscarriage.
+7. Compare GSC query-page rows and page indexing after deployment. The August baseline is the recovery target, not a guarantee of future results.
+
+### Evidence limitations
+- Search Console query rows are actual impressions and clicks, not monthly search-volume estimates.
+- The high-visibility period starts on August 19 in the available daily series; no inference is made about August 1–18.
+- A crawler or code diff cannot prove the cause of ranking loss. Exact production deployment dates, server logs, historical URL status, index coverage, and query/page changes are still needed.
+- No merge or production deployment is performed by this branch update.
+
+### Landing-page evidence and legacy URL status checked on 2026-12-16
+
+The August 19–31 page breakdown is especially useful for recovery planning:
+
+| August landing URL | Clicks | Impressions | Current Search Console inspection | Interpretation / next action |
+|---|---:|---:|---|---|
+| /articles/art-1787608290963 | 12 | 40 | Page with redirect → /cytotec-saudi-arabia/ | Preserve the existing relevant country redirect; no new action |
+| /articles/art-1787406335293 | 8 | 53 | Page with redirect → /saudi-arabia/abortion-medications | Destination is outside current sitemap; inspect destination before any change |
+| /articles/art-1787162759904 | 5 | 21 | Not found (404) | Old query sample is mainly Saudi product wording; recover only after old content is identified |
+| /articles/art-1787267412626 | 3 | 14 | Page with redirect → /cytotec-saudi-arabia/ | Existing relevant country redirect |
+| /articles/art-1787167237782 | 2 | 39 | Not found (404) | Mixed UAE/Saudi product wording; inspect old source before redirect |
+| /articles/art-1787639358807 | 2 | 21 | Crawled — currently not indexed | Do not create a duplicate replacement without reading old content |
+| /articles/art-1787299480443 | 1 | 54 | Not found (404) | Queries included administration/method wording; do not redirect to instructional content; review old content and map only to neutral safety information if justified |
+| /articles/art-1787339259946 | 1 | 61 | Not found (404) | City/product search wording; no city doorway replacement |
+| /articles/art-1787438833866 | 0 | 79 | Not found (404) | Query included a Misoprostol safety question; likely candidate for neutral ingredient information, pending old-content verification |
+| /articles/art-1787439126574 | 0 | 30 | Not found (404) | City query family; no new city page |
+
+The two highest-click legacy pages account for 20 of the 26 clicks in the August 19–31 window (12 + 8). Several additional 404 URLs received impressions. This is a more concrete recovery lead than adding many new city pages.
+
+**Redirect gate:** Do not add blanket redirects for /articles/art-*. First recover each page's original content/title and verify whether its intent maps to one current canonical URL. Only then add a one-to-one 301 where the destination is genuinely equivalent or a clearly relevant safe successor. Do not redirect transactional or self-use queries into purchase CTAs or dosing instructions.
+
+### Current query ownership warning
+
+During 2026-10-01 through 2026-12-13, Search Console associated broad queries such as ادويه الاجهاض, حبوب اجهاض, حبوب اسقاط, and حبوب الاجهاض with /mifepristone/. The page's title/H1 are currently ingredient-specific, but its broader sections and internal links may be contributing to query ambiguity. Keep /mifepristone/ focused on the active ingredient and its medicine literacy; keep the broad informational owner at /pregnancy-termination-medications/. Do not alter canonical or redirect until page/query and content review is complete.
+
+### New editorial owner added in this branch
+
+- /articles/herbs-and-pregnancy-risks/ owns the educational query family about herbs said to cause miscarriage and the risks of herbal products in pregnancy.
+- It links to delayed-period, home-pregnancy-test, and ectopic-pregnancy warning pages.
+- The article is evidence-based and deliberately excludes recipes, doses, preparation steps, and instructions for inducing miscarriage.
+- /articles/gestational-sac-and-fetal-sex/ remains the owner for questions about fetal sex and ultrasound; symptom-based sex prediction is explicitly not presented as medically reliable.
+- The new herbs article is added to /articles/ and sitemap.xml.
+
+### Implemented on the recovery branch
+
+- Homepage title, meta description, Open Graph site identity, structured-data names, visible H1, hero text, and footer now use the approved brand **صحة المرأة الخليجية** while retaining sehaher.com.
+- The homepage's ectopic-pregnancy card now links to the general ectopic-pregnancy warning-signs page rather than the Cytotec-specific misconception page.
+- The new herbal-risk article is added to the article library and sitemap.
+- No existing URL was deleted or renamed. No canonical, robots rule, WhatsApp destination, phone number, DNS, or Cloudflare production setting was changed. Three existing legacy redirect destinations were refined based on their observed August query/page intent: the Saudi regulatory query now points to the Saudi country hub, the mixed UAE/Saudi query now points to the Gulf hub, and the Riyadh/Saudi query now points to the Saudi country hub. No new legacy URL patterns were added. The existing photographic/logo file was preserved; only the text-based social preview asset `assets/brand-social-card.svg` was updated to display the approved brand.
+- Changes are committed only to branch seo/gulf-womens-health-master-map-2026-12-16; they are not merged or deployed to production.
+
+
+## Keyword ownership addendum — pregnancy, period and herbal-risk searches
+
+| Search-intent family | Synonyms / variants to retain | Single owner URL | Supporting URLs | Ownership rule |
+|---|---|---|---|---|
+| أعراض الحمل المبكرة | أعراض الحمل، أعراض الحمل المبكرة، علامات الحمل، أعراض الحمل قبل الدورة | /pregnancy/early-symptoms/ | /articles/early-pregnancy-symptoms-first-time/ | The detailed early-symptom page owns this query family; the /pregnancy/ page is a navigation hub only |
+| أعراض الحمل لأول مرة | أعراض الحمل لأول مرة، أول علامات الحمل | /articles/early-pregnancy-symptoms-first-time/ | /pregnancy/early-symptoms/ | Keep the first-time framing distinct; avoid copying the full early-symptom article |
+| تأخر الدورة وانقطاعها | تأخر الدورة، انقطاع الدورة، غياب الدورة، أسباب تأخر الدورة الشهرية | /articles/delayed-period-causes/ | /pregnancy/negative-test-period-late/, /pregnancy/concerned-about-pregnancy/stress-and-period/ | The causes page owns the broad query; the other pages own the negative-test and stress-specific questions |
+| الحمل ببنت أو ولد | أعراض الحمل ببنت، أعراض الحمل بولد، معرفة نوع الجنين، كيس الحمل وجنس الجنين | /articles/gestational-sac-and-fetal-sex/ | /pregnancy/ | Address myths and explain limits of symptom-based predictions; do not present symptoms as a reliable way to identify fetal sex |
+| الحمل خارج الرحم | أعراض الحمل خارج الرحم، علامات الحمل خارج الرحم، ألم جهة واحدة مع احتمال الحمل | /pregnancy/ectopic-pregnancy-warning-signs/ | /articles/ectopic-pregnancy-signs/, /cytotec-and-ectopic-pregnancy/ | General ectopic symptoms belong to the pregnancy warning page; the Cytotec-specific page only corrects the misconception that abortion medicines treat ectopic pregnancy |
+| الأعشاب والإجهاض | أعشاب تسبب الإجهاض، هل الأعشاب تجهض الحمل، الأعشاب والحمل | /articles/herbs-and-pregnancy-risks/ | /pregnancy/ | Educational risk explanation only; no recipes, doses, preparation instructions, or self-induction guidance |
+
+### Pregnancy hub separation implemented
+
+The URL /pregnancy/ previously used the same broad early-pregnancy-symptom title and H1 as its dedicated child page. It is now a navigation hub titled “دليل الحمل والاختبارات” with links to each specific intent. The child page /pregnancy/early-symptoms/ remains the detailed owner for early-pregnancy symptoms. This preserves the existing /pregnancy/ URL and its canonical while reducing direct title/H1 overlap.
+
+### Legacy redirect reconciliation
+
+The current repository's _redirects file already contains explicit 301 rules for several old /articles/art-* URLs. The Search Console inspection timestamps for some 404 results (for example, 2026-10-16) predate the latest repository redirect state. Therefore those 404 verdicts must not be reported as proof that the current production redirect is broken. The current `_redirects` file already contains explicit rules for several sampled URLs: `art-1787162759904` and `art-1787639358807` to `/cytotec-saudi-arabia/`; `art-1787167237782` and `art-1787339259946` to `/cytotec-safety/`; `art-1787438833866` to `/misoprostol-medical-information/`; and `art-1787406335293` to `/cytotec-prescription-status/`. The GSC inspection for the latter was last crawled 2026-10-07 and reported an older canonical destination, so verify the live redirect and canonical after deployment. There are no current rules in the inspected file for `art-1787299480443` and `art-1787439126574`. After deployment, re-inspect each exact URL and verify the live response and Google-selected canonical. Review destination relevance before changing any existing rule.
+
+
+
+### Reconciliation note — legacy redirects
+
+Search Console's URL Inspection is a snapshot from the last Google crawl, not a live HTTP test. The repository's current `_redirects` file contains later 301 mappings for several URLs that Google had reported as 404 in October/November. Do not make another redirect based only on those stale 404 labels. First verify the deployed Cloudflare response, then request/await Google recrawl. The remaining unmatched legacy URLs need original-content recovery before a redirect decision.
+
+
+### Landing-page comparison: peak window vs recent window
+
+| Window | Leading landing page | Clicks | Impressions | Observation |
+|---|---|---:|---:|---|
+| 2026-08-19 to 2026-08-31 | /articles/art-1787608290963 | 12 | 40 | Legacy dynamic article URL, now redirected to Saudi country hub |
+| 2026-08-19 to 2026-08-31 | /articles/art-1787406335293 | 8 | 53 | Legacy dynamic article URL, now redirected by repository rule |
+| 2026-08-19 to 2026-08-31 | /articles/art-1787162759904 | 5 | 21 | Legacy dynamic article URL, now has a repository 301 rule to Saudi hub |
+| 2026-10-01 to 2026-12-13 | / | 10 | 23 | Homepage became the leading landing page by clicks in this recent window |
+| 2026-10-01 to 2026-12-13 | /mifepristone/ | 3 | 64 | Ingredient page receives broad medicine-related queries; protect its ingredient-specific scope |
+| 2026-10-01 to 2026-12-13 | /saudi-arabia | 1 | 9 | Legacy/non-sitemap path still receives a small number of impressions |
+
+The recent window's top pages do not show the same old dynamic article URLs among the leading landing pages. This is consistent with a change in the set of ranking URLs, but does not by itself prove that redirects caused the change or that every old URL has been recrawled.
+
+### Recovery interpretation
+
+The peak period's clicks were concentrated on a small number of legacy article URLs, while recent clicks are concentrated on the homepage and the Mifepristone page. The most important recovery tasks are therefore:
+1. Verify that every existing legacy 301 is live in Cloudflare Production and points to a semantically appropriate owner.
+2. Reinspect the legacy URLs in Search Console after Google has recrawled the deployed redirect rules.
+3. Keep the Saudi country page as the local informational owner; do not recreate city-level purchase pages.
+4. Keep the Mifepristone page about Mifepristone and prevent it from becoming the broad owner for every abortion-medication query.
+5. Track the homepage, pregnancy hub, early-symptom page, ectopic warning page, and new herbs article separately in GSC after release.
+
+
+### Redirect target refinements made in this branch
+
+Three existing legacy redirect destinations were adjusted after comparing the August query/page rows with the actual current owner-page scope:
+
+| Legacy path | Prior destination | Branch destination | Why |
+|---|---|---|---|
+| /articles/art-1787406335293 | /cytotec-prescription-status/ | /cytotec-saudi-arabia/ | Its August queries included “شروط الإجهاض في السعودية” and “هل الإجهاض مسموح في السعودية”; the country hub is the better owner for local Saudi regulatory context than a generic prescription-status explainer |
+| /articles/art-1787167237782 | /cytotec-safety/ | /gulf-medication-information/ | Its August query rows referenced both UAE and Saudi Arabia, so a Gulf information index is a better geographic match |
+| /articles/art-1787339259946 | /cytotec-safety/ | /cytotec-saudi-arabia/ | Its query rows were Riyadh/Saudi-specific, so the Saudi country hub is the relevant neutral information destination |
+
+These are changes to existing explicit redirects only. No wildcard or blanket redirect was introduced. Verify the final HTTP 301 and Google-selected canonical after Cloudflare Production deployment; the last Search Console inspections for some legacy URLs predate the current branch changes.
+
+
+## Pillar page update — 2026-12-16
+
+The primary broad informational owner for the query family **أدوية إجهاض الحمل / حبوب إجهاض الحمل / أدوية إنهاء الحمل** is now the expanded page:
+
+- Canonical owner: `/pregnancy-termination-medications/`
+- Page role: comprehensive Arabic medical-information and FAQ pillar, covering medicine-name literacy, unplanned-pregnancy questions, side-effect awareness, ectopic-pregnancy emergency signs, herbal misinformation, privacy, and country-level regulatory verification.
+- Supporting pages: `/cytotec/`, `/misoprostol/`, `/mifepristone/`, `/cytotec-vs-misoprostol/`, the pregnancy-testing and ectopic-warning pages, and the herbal-risk article.
+- The article-library card now links to the pillar using the query-facing title **أدوية إجهاض الحمل: الدليل الشامل**.
+- The page does not target medicine purchasing, stock, delivery, or instructions for self-use. It contains no dosage schedule or administration steps.
+- Keep `/medication-abortion-information/` under overlap review. Do not redirect or canonicalize it until Search Console query-page data, backlinks, and actual content differences are compared. Do not split the broad query family into competing URLs.
