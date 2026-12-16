@@ -275,3 +275,57 @@ The rewritten Kuwait and Qatar pages are shorter (625 and 609 extracted words re
 - No production merge, deployment, URL change, canonical change, robots change, sitemap change, image change, or sitewide WhatsApp/DNS change was made.
 - The legacy `/cytotec-price-availability/` slug remains unchanged pending a later indexing decision based on first-party performance data.
 - Google Search Console remains unconnected. Do not infer query rankings, clicks, CTR, or actual cannibalization from the crawler or text-similarity check.
+
+
+## 12. Further country-page and intent cleanup — 2026-12-16
+
+Two more country pages were rewritten using current official regulatory references:
+
+- `/cytotec-bahrain/`: now explains the NHRA distinction between product classification and separate product registration, links to Bahrain's official classification and new-medicine-registration services, and explicitly avoids claiming that a named Cytotec/Misoprostol product is registered.
+- `/cytotec-oman/`: now focuses on Oman's Drug Safety Center, its published responsibilities for product registration, pharmacy/pharmacist licensing, drug control and post-marketing surveillance, and its product-registration/classification services. It distinguishes regulator functions from proof of registration for any specific product.
+
+The old repeated commercial/availability paragraphs, page-level price/stock inquiry sections, medicine-specific WhatsApp inquiry buttons, and Oman inventory widget script were removed from these two medicine-information pages. The existing hero images and site logo assets were retained. The site's general WhatsApp configuration and contact number were not changed.
+
+### Current country-page text similarity snapshot
+
+| Pair | Similarity |
+|---|---:|
+| Bahrain vs Oman | 14.1% |
+| Saudi Arabia vs UAE | 11.9% |
+| Bahrain vs Qatar | 8.5% |
+| Kuwait vs Oman | 8.2% |
+| Qatar vs Oman | 8.1% |
+| Kuwait vs Bahrain | 8.0% |
+| Kuwait vs Qatar | 5.7% |
+
+The same five-word-shingle Jaccard diagnostic was used. This is a local content comparison, not a Google metric. The Bahrain/Oman pair fell from 38.3% to 14.1% after both pages were rewritten.
+
+### Secondary Misoprostol URL given a distinct purpose
+
+- `/misoprostol/` remains the main owner for general active-ingredient information.
+- `/misoprostol-medical-information/` has been rewritten as a focused guide to reading the official product leaflet and checking product identity, strength/form, warnings, interactions, source and update date.
+- The secondary URL remains unchanged, with its existing canonical retained. No redirect or noindex decision was made.
+
+### Official references checked during this pass
+
+- Kuwait Ministry of Health: published pharmaceutical product registration requirements and local-agent process.
+- Qatar Ministry of Public Health: DHP/2025/04 circular (24 April 2025) on regulated pharmacy practice and licensing.
+- Bahrain NHRA / Bahrain National Portal: product classification service, new medicine registration service, and medicine import licensing.
+- Oman Ministry of Health Drug Safety Center: official center responsibilities, pharmaceutical product registration and product classification services.
+
+These references support descriptions of the regulatory bodies and processes only. They do not establish current registration, availability, prescription status, or suitability of Cytotec/Misoprostol products in any of the four countries.
+
+## 13. Updated work status
+
+- [x] Master intent map created.
+- [x] Live 50-page crawl findings recorded.
+- [x] Kuwait and Qatar country pages rewritten to remove duplicated blocks.
+- [x] Bahrain and Oman country pages rewritten with country-specific regulator information.
+- [x] Price/availability landing page changed to neutral registration-verification education; page-specific availability/WhatsApp CTA removed.
+- [x] Secondary Misoprostol page assigned a distinct leaflet-verification purpose.
+- [x] Post-edit country text similarity rechecked.
+- [ ] Review Saudi Arabia and UAE pages for the same commercial boilerplate and verify their official sources.
+- [ ] Review all remaining URLs and internal links beyond the 50-page crawl cap.
+- [ ] Connect Search Console when account access is restored; query-level cannibalization remains unverified.
+- [ ] Run a build/link/HTML QA against the deployed preview or local build environment.
+- [ ] Obtain owner approval before production merge/deploy or indexing/URL changes.
