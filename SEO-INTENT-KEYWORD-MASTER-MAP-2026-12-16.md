@@ -341,3 +341,32 @@ These references support descriptions of the regulatory bodies and processes onl
 - `robots.txt`, `_redirects`, `sitemap.xml`, sitewide WhatsApp configuration, logo files, DNS, and production deployment were not changed.
 - The current full-domain OpenSEO audit was rerun after the first content pass but remains capped at 50 pages on the connected Free plan; it completed with `crawl-page-limit`. It does not test the unpublished branch edits because the branch is not deployed.
 
+
+
+## Arabic-first implementation rules (confirmed 2026-12-16)
+
+The site is an Arabic-language publication. Arabic is the primary language for all page content, metadata, navigation, headings, accessibility labels, and editorial explanations. English is retained only where it is a useful medicine/brand spelling, scientific term, acronym, or official source title.
+
+- Preserve `<html lang="ar" dir="rtl">` on Arabic pages.
+- Write natural Arabic titles and meta descriptions; do not create English-language variants merely to target transliterations.
+- Consolidate spelling variants such as «سايتوتك»، «سايتوتيك»، and Cytotec in the appropriate Arabic owner page rather than generating duplicate URLs.
+- Use Arabic internal-link anchors that describe the destination clearly.
+- Keep English scientific names in parentheses where they improve identification (e.g. Misoprostol), not as a substitute for Arabic explanations.
+- Check RTL layout, breadcrumb order, navigation, image alt text, and mobile reading flow when rendering is available.
+- Do not translate official agency names or legal terms loosely; preserve the official Arabic name and add the English name only when useful.
+
+## Additional review-branch edits — 2026-12-16
+
+- `cytotec-saudi-arabia/index.html`: removed the page-specific commercial inquiry section, price/availability WhatsApp CTA, and WhatsApp-linked promotional image. Replaced the closing sales prompt with a neutral Arabic information-boundary notice. The general site-wide contact configuration was not changed.
+- `cytotec-uae/index.html`: same page-level cleanup; preserved Arabic page identity and local content.
+- `cytotec-vs-misoprostol/index.html`: removed its page-specific price/availability WhatsApp CTA and contact banner.
+- `pregnancy-termination-medications/index.html`: removed the page-specific commercial CTA and replaced it with a neutral Arabic notice.
+- `medicine-authenticity-and-safety/index.html`: removed an empty WhatsApp-linked contact banner that did not add useful information.
+- No URL, canonical, robots, sitemap, DNS, global WhatsApp configuration, production branch, or deployment changes were made.
+
+## Remaining validation notes
+
+- Saudi and UAE pages still need a source-by-source check of every local regulatory statement and a full visual/RTL render check. A previously embedded Saudi product-register statement should be revalidated against the current SFDA record before production publication.
+- Pages with informational overlap still require editorial comparison: `/cytotec-uses/`, `/cytotec-safety/`, `/cytotec-side-effects/`, `/cytotec-prescription-status/`, `/cytotec-vs-misoprostol/`, `/pregnancy-termination-medications/`, and `/medication-abortion-information/`.
+- Arabic-language implementation must be checked on pharmacy-service pages as a separate service-intent cluster. Avoid implying stock, dispensing, delivery, partnerships, or product access unless independently documented and legally appropriate.
+- Google Search Console remains unavailable to this workflow; no query, click, CTR, impression, or ranking claims are made.
