@@ -210,3 +210,23 @@ Therefore, query-to-page cannibalization cannot yet be confirmed from current fi
 - [ ] Connect GSC and retrieve query + page data for 3 months and 28 days.
 - [ ] Compare repeated content across all six country hubs.
 - [ ] Only then prepare a page-by-page edit plan and request approval for any consequential URL/indexing changes.
+
+
+### Paragraph-level uniqueness comparison — six country pages
+
+A local text comparison was run against the six country HTML files on this branch. The comparison removed HTML tags and compared five-word phrase shingles; it is a diagnostic similarity signal, not a Google duplicate-content score.
+
+| Pair | Text similarity (5-word shingle Jaccard) | Interpretation |
+|---|---:|---|
+| Kuwait vs Qatar | **68.1%** | High overlap; manual rewrite of shared body sections is the first country-page content priority |
+| Bahrain vs Oman | 38.3% | Noticeable template/boilerplate overlap; inspect shared sections |
+| Bahrain vs Qatar | 37.7% | Noticeable template/boilerplate overlap; inspect shared sections |
+| Kuwait vs Bahrain | 36.7% | Noticeable template/boilerplate overlap; inspect shared sections |
+| Qatar vs Oman | 36.4% | Noticeable template/boilerplate overlap; inspect shared sections |
+| Kuwait vs Oman | 34.9% | Noticeable template/boilerplate overlap; inspect shared sections |
+| UAE against other country pages | 12.3–14.3% | Lower overlap in this comparison |
+| Saudi Arabia against other country pages | 10.5–11.9% | Lower overlap in this comparison |
+
+The Kuwait and Qatar pair also contains multiple exactly repeated long paragraphs, not merely shared navigation. Examples include the same generic copy on result-page reliability, medicine verification, urgent-care guidance, pharmacy/contact limitations, and FAQ answers. Some shared safety language is appropriate, but repeated long explanatory blocks weaken country-specific value.
+
+**Action:** rewrite the Kuwait and Qatar pages as separate local resources. Retain a brief shared safety notice if needed, but replace repeated body sections with unique, verified local material: the responsible authority, exact official registry or circular, what that source does and does not establish, the local complaint/verification pathway, and the date checked. Do not add city pages or procurement CTAs. Review Bahrain/Oman next. This is an editorial priority, not a decision to merge country URLs.
