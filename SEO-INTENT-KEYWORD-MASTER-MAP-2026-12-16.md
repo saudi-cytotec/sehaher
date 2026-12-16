@@ -500,7 +500,7 @@ During 2026-10-01 through 2026-12-13, Search Console associated broad queries su
 - Homepage title, meta description, Open Graph site identity, structured-data names, visible H1, hero text, and footer now use the approved brand **صحة المرأة الخليجية** while retaining sehaher.com.
 - The homepage's ectopic-pregnancy card now links to the general ectopic-pregnancy warning-signs page rather than the Cytotec-specific misconception page.
 - The new herbal-risk article is added to the article library and sitemap.
-- No existing URL was deleted or renamed. No canonical, robots rule, legacy redirect, WhatsApp destination, phone number, or Cloudflare setting was changed. The existing photographic/logo file was preserved; only the text-based social preview asset `assets/brand-social-card.svg` was updated to display the approved brand.
+- No existing URL was deleted or renamed. No canonical, robots rule, WhatsApp destination, phone number, DNS, or Cloudflare production setting was changed. Three existing legacy redirect destinations were refined based on their observed August query/page intent: the Saudi regulatory query now points to the Saudi country hub, the mixed UAE/Saudi query now points to the Gulf hub, and the Riyadh/Saudi query now points to the Saudi country hub. No new legacy URL patterns were added. The existing photographic/logo file was preserved; only the text-based social preview asset `assets/brand-social-card.svg` was updated to display the approved brand.
 - Changes are committed only to branch seo/gulf-womens-health-master-map-2026-12-16; they are not merged or deployed to production.
 
 
@@ -551,3 +551,16 @@ The peak period's clicks were concentrated on a small number of legacy article U
 3. Keep the Saudi country page as the local informational owner; do not recreate city-level purchase pages.
 4. Keep the Mifepristone page about Mifepristone and prevent it from becoming the broad owner for every abortion-medication query.
 5. Track the homepage, pregnancy hub, early-symptom page, ectopic warning page, and new herbs article separately in GSC after release.
+
+
+### Redirect target refinements made in this branch
+
+Three existing legacy redirect destinations were adjusted after comparing the August query/page rows with the actual current owner-page scope:
+
+| Legacy path | Prior destination | Branch destination | Why |
+|---|---|---|---|
+| /articles/art-1787406335293 | /cytotec-prescription-status/ | /cytotec-saudi-arabia/ | Its August queries included “شروط الإجهاض في السعودية” and “هل الإجهاض مسموح في السعودية”; the country hub is the better owner for local Saudi regulatory context than a generic prescription-status explainer |
+| /articles/art-1787167237782 | /cytotec-safety/ | /gulf-medication-information/ | Its August query rows referenced both UAE and Saudi Arabia, so a Gulf information index is a better geographic match |
+| /articles/art-1787339259946 | /cytotec-safety/ | /cytotec-saudi-arabia/ | Its query rows were Riyadh/Saudi-specific, so the Saudi country hub is the relevant neutral information destination |
+
+These are changes to existing explicit redirects only. No wildcard or blanket redirect was introduced. Verify the final HTTP 301 and Google-selected canonical after Cloudflare Production deployment; the last Search Console inspections for some legacy URLs predate the current branch changes.
