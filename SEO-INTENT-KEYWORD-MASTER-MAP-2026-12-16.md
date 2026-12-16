@@ -564,3 +564,15 @@ Three existing legacy redirect destinations were adjusted after comparing the Au
 | /articles/art-1787339259946 | /cytotec-safety/ | /cytotec-saudi-arabia/ | Its query rows were Riyadh/Saudi-specific, so the Saudi country hub is the relevant neutral information destination |
 
 These are changes to existing explicit redirects only. No wildcard or blanket redirect was introduced. Verify the final HTTP 301 and Google-selected canonical after Cloudflare Production deployment; the last Search Console inspections for some legacy URLs predate the current branch changes.
+
+
+## Pillar page update — 2026-12-16
+
+The primary broad informational owner for the query family **أدوية إجهاض الحمل / حبوب إجهاض الحمل / أدوية إنهاء الحمل** is now the expanded page:
+
+- Canonical owner: `/pregnancy-termination-medications/`
+- Page role: comprehensive Arabic medical-information and FAQ pillar, covering medicine-name literacy, unplanned-pregnancy questions, side-effect awareness, ectopic-pregnancy emergency signs, herbal misinformation, privacy, and country-level regulatory verification.
+- Supporting pages: `/cytotec/`, `/misoprostol/`, `/mifepristone/`, `/cytotec-vs-misoprostol/`, the pregnancy-testing and ectopic-warning pages, and the herbal-risk article.
+- The article-library card now links to the pillar using the query-facing title **أدوية إجهاض الحمل: الدليل الشامل**.
+- The page does not target medicine purchasing, stock, delivery, or instructions for self-use. It contains no dosage schedule or administration steps.
+- Keep `/medication-abortion-information/` under overlap review. Do not redirect or canonicalize it until Search Console query-page data, backlinks, and actual content differences are compared. Do not split the broad query family into competing URLs.
