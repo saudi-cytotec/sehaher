@@ -935,3 +935,34 @@ body:not(.homepage) .topbar .container:after{content:"سايتوتك | ميزو�
 .page-feature-image img{display:block;width:100%;max-width:760px;height:auto;max-height:460px;object-fit:contain;margin:auto;border-radius:14px}
 .page-feature-image figcaption{max-width:760px;margin:10px auto 0;color:#647b80;font-size:.85rem;line-height:1.8;text-align:center}
 @media(max-width:600px){.brand-hero-image{max-height:230px;border-radius:16px}.page-feature-image{padding:9px;border-radius:16px}}
+
+
+/* SehaHer brand and editorial UI correction — 2026-12-16
+   Restore the actual women's-health identity and existing site contact controls. */
+.brand img{display:block!important;width:58px!important;height:58px!important;object-fit:contain!important}
+.brand span{display:inline!important;color:#12384d!important;font-size:1.12rem!important;font-weight:900!important}
+.brand:before,.brand:after{content:none!important;display:none!important}
+body:not(.homepage) .topbar .container{font-size:.82rem!important}
+body:not(.homepage) .topbar .container:after{content:none!important;display:none!important}
+.footer-reference .footer-brand-row img{display:block!important}
+.footer-reference .footer-brand-name:before{content:none!important;display:none!important}
+.footer-reference .footer-brand-name{font-size:inherit!important}
+.whatsapp,.whatsapp-float,.sehaher-whatsapp-float{display:flex!important;visibility:visible!important;opacity:1!important}
+.whatsapp-float,.sehaher-whatsapp-float{align-items:center!important;justify-content:center!important}
+.article{max-width:940px!important;padding:clamp(22px,4vw,54px)!important;margin:28px auto!important;background:#fff!important}
+.article h1{max-width:820px!important;margin:0 auto 20px!important;font-size:clamp(1.9rem,4vw,2.8rem)!important;line-height:1.35!important}
+.article h2{margin-top:2rem!important;padding-bottom:.55rem!important;border-bottom:1px solid #e4eeeb!important}
+.article p,.article li{color:#344f5b!important;line-height:2.05!important}
+.article .breadcrumbs{font-size:.88rem!important;color:#6b7f83!important}
+.article figure,.article .page-feature-image{overflow:hidden}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}
+.grid>.card{display:block;min-width:0;padding:22px!important;background:linear-gradient(155deg,#fff,#f7fbfa)!important;border:1px solid #dce8e6!important;border-radius:18px!important;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease!important}
+.grid>.card:hover{transform:translateY(-3px)!important;border-color:#9bc9c2!important;box-shadow:0 15px 32px rgba(18,56,77,.09)!important}
+.grid>.card h3{margin:0 0 8px!important;color:#12384d!important;font-size:1.12rem!important}
+.grid>.card p{margin:0!important;color:#536d75!important;font-size:.94rem!important;line-height:1.85!important}
+.notice{margin:24px 0!important;padding:18px 20px!important;border-radius:14px!important;line-height:2!important}
+.header .nav{min-height:76px!important}
+.links{gap:clamp(8px,1.1vw,18px)!important;flex-wrap:wrap!important}
+.links a{font-size:.85rem!important}
+@media(max-width:850px){.container{width:min(100% - 36px,720px)!important}.nav{flex-wrap:wrap!important}.links{width:100%;justify-content:center!important;flex-wrap:wrap!important}.article{margin:16px auto!important}.grid{grid-template-columns:1fr!important}}
+@media(max-width:560px){.container{width:calc(100% - 28px)!important}.brand img{width:48px!important;height:48px!important}.brand span{font-size:1rem!important}.article{padding:20px 16px!important;border-radius:14px!important}.article h1{font-size:1.75rem!important}.article h2{font-size:1.35rem!important}.article p,.article li{font-size:.98rem!important}.grid>.card{padding:18px!important}}
