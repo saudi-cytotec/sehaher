@@ -528,3 +528,26 @@ The current repository's _redirects file already contains explicit 301 rules for
 ### Reconciliation note — legacy redirects
 
 Search Console's URL Inspection is a snapshot from the last Google crawl, not a live HTTP test. The repository's current `_redirects` file contains later 301 mappings for several URLs that Google had reported as 404 in October/November. Do not make another redirect based only on those stale 404 labels. First verify the deployed Cloudflare response, then request/await Google recrawl. The remaining unmatched legacy URLs need original-content recovery before a redirect decision.
+
+
+### Landing-page comparison: peak window vs recent window
+
+| Window | Leading landing page | Clicks | Impressions | Observation |
+|---|---|---:|---:|---|
+| 2026-08-19 to 2026-08-31 | /articles/art-1787608290963 | 12 | 40 | Legacy dynamic article URL, now redirected to Saudi country hub |
+| 2026-08-19 to 2026-08-31 | /articles/art-1787406335293 | 8 | 53 | Legacy dynamic article URL, now redirected by repository rule |
+| 2026-08-19 to 2026-08-31 | /articles/art-1787162759904 | 5 | 21 | Legacy dynamic article URL, now has a repository 301 rule to Saudi hub |
+| 2026-10-01 to 2026-12-13 | / | 10 | 23 | Homepage became the leading landing page by clicks in this recent window |
+| 2026-10-01 to 2026-12-13 | /mifepristone/ | 3 | 64 | Ingredient page receives broad medicine-related queries; protect its ingredient-specific scope |
+| 2026-10-01 to 2026-12-13 | /saudi-arabia | 1 | 9 | Legacy/non-sitemap path still receives a small number of impressions |
+
+The recent window's top pages do not show the same old dynamic article URLs among the leading landing pages. This is consistent with a change in the set of ranking URLs, but does not by itself prove that redirects caused the change or that every old URL has been recrawled.
+
+### Recovery interpretation
+
+The peak period's clicks were concentrated on a small number of legacy article URLs, while recent clicks are concentrated on the homepage and the Mifepristone page. The most important recovery tasks are therefore:
+1. Verify that every existing legacy 301 is live in Cloudflare Production and points to a semantically appropriate owner.
+2. Reinspect the legacy URLs in Search Console after Google has recrawled the deployed redirect rules.
+3. Keep the Saudi country page as the local informational owner; do not recreate city-level purchase pages.
+4. Keep the Mifepristone page about Mifepristone and prevent it from becoming the broad owner for every abortion-medication query.
+5. Track the homepage, pregnancy hub, early-symptom page, ectopic warning page, and new herbs article separately in GSC after release.
