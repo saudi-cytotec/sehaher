@@ -502,3 +502,24 @@ During 2026-10-01 through 2026-12-13, Search Console associated broad queries su
 - The new herbal-risk article is added to the article library and sitemap.
 - No existing URL was deleted or renamed. No existing canonical, robots rule, legacy redirect, image file, WhatsApp destination, phone number, or Cloudflare setting was changed.
 - Changes are committed only to branch seo/gulf-womens-health-master-map-2026-12-16; they are not merged or deployed to production.
+
+
+## Keyword ownership addendum — pregnancy, period and herbal-risk searches
+
+| Search-intent family | Synonyms / variants to retain | Single owner URL | Supporting URLs | Ownership rule |
+|---|---|---|---|---|
+| أعراض الحمل المبكرة | أعراض الحمل، أعراض الحمل المبكرة، علامات الحمل، أعراض الحمل قبل الدورة | /pregnancy/early-symptoms/ | /articles/early-pregnancy-symptoms-first-time/ | The detailed early-symptom page owns this query family; the /pregnancy/ page is a navigation hub only |
+| أعراض الحمل لأول مرة | أعراض الحمل لأول مرة، أول علامات الحمل | /articles/early-pregnancy-symptoms-first-time/ | /pregnancy/early-symptoms/ | Keep the first-time framing distinct; avoid copying the full early-symptom article |
+| تأخر الدورة وانقطاعها | تأخر الدورة، انقطاع الدورة، غياب الدورة، أسباب تأخر الدورة الشهرية | /articles/delayed-period-causes/ | /pregnancy/negative-test-period-late/, /pregnancy/concerned-about-pregnancy/stress-and-period/ | The causes page owns the broad query; the other pages own the negative-test and stress-specific questions |
+| الحمل ببنت أو ولد | أعراض الحمل ببنت، أعراض الحمل بولد، معرفة نوع الجنين، كيس الحمل وجنس الجنين | /articles/gestational-sac-and-fetal-sex/ | /pregnancy/ | Address myths and explain limits of symptom-based predictions; do not present symptoms as a reliable way to identify fetal sex |
+| الحمل خارج الرحم | أعراض الحمل خارج الرحم، علامات الحمل خارج الرحم، ألم جهة واحدة مع احتمال الحمل | /pregnancy/ectopic-pregnancy-warning-signs/ | /articles/ectopic-pregnancy-signs/, /cytotec-and-ectopic-pregnancy/ | General ectopic symptoms belong to the pregnancy warning page; the Cytotec-specific page only corrects the misconception that abortion medicines treat ectopic pregnancy |
+| الأعشاب والإجهاض | أعشاب تسبب الإجهاض، هل الأعشاب تجهض الحمل، الأعشاب والحمل | /articles/herbs-and-pregnancy-risks/ | /pregnancy/ | Educational risk explanation only; no recipes, doses, preparation instructions, or self-induction guidance |
+
+### Pregnancy hub separation implemented
+
+The URL /pregnancy/ previously used the same broad early-pregnancy-symptom title and H1 as its dedicated child page. It is now a navigation hub titled “دليل الحمل والاختبارات” with links to each specific intent. The child page /pregnancy/early-symptoms/ remains the detailed owner for early-pregnancy symptoms. This preserves the existing /pregnancy/ URL and its canonical while reducing direct title/H1 overlap.
+
+### Legacy redirect reconciliation
+
+The current repository's _redirects file already contains explicit 301 rules for several old /articles/art-* URLs. The Search Console inspection timestamps for some 404 results (for example, 2026-10-16) predate the latest repository redirect state. Therefore those 404 verdicts must not be reported as proof that the current production redirect is broken. After deployment, re-inspect each exact URL and verify the live response and Google-selected canonical. The current redirect file maps the sampled URLs to country, safety, or ingredient information; review destination relevance before changing any rule.
+
