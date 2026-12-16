@@ -370,3 +370,25 @@ The site is an Arabic-language publication. Arabic is the primary language for a
 - Pages with informational overlap still require editorial comparison: `/cytotec-uses/`, `/cytotec-safety/`, `/cytotec-side-effects/`, `/cytotec-prescription-status/`, `/cytotec-vs-misoprostol/`, `/pregnancy-termination-medications/`, and `/medication-abortion-information/`.
 - Arabic-language implementation must be checked on pharmacy-service pages as a separate service-intent cluster. Avoid implying stock, dispensing, delivery, partnerships, or product access unless independently documented and legally appropriate.
 - Google Search Console remains unavailable to this workflow; no query, click, CTR, impression, or ranking claims are made.
+
+
+## User-preserved commercial elements and subsequent review — 2026-12-16
+
+The user explicitly confirmed that WhatsApp numbers/links, images, prices, and all buttons must remain untouched. Accordingly, any page-level edits made during the immediately preceding review that removed or replaced these elements were reverted from the exact pre-edit branch versions:
+- `cytotec-saudi-arabia/index.html`
+- `cytotec-uae/index.html`
+- `cytotec-vs-misoprostol/index.html`
+- `pregnancy-termination-medications/index.html`
+- `medicine-authenticity-and-safety/index.html`
+- `services/index.html`
+
+No site-wide WhatsApp script, phone number, images, price content, buttons, or product/service UI was intentionally modified in the restored versions. The pharmacy-services overview and country pages were inspected: they are Arabic RTL, have Arabic metadata and canonical URLs, and contain explicit wording that branch/license claims must be verified; no changes were required there.
+
+## Arabic city-page review
+
+The 18 city/location pages checked all use `lang="ar" dir="rtl"`, Arabic title/description/H1, and existing canonical URLs. Their titles and descriptions are Arabic-first. This review did not alter the city pages, their images, WhatsApp links, prices, or buttons. City-page uniqueness and indexation decisions remain subject to evidence; do not mass-generate more city pages or alter canonicals/noindex based on assumptions.
+
+## Additional editorial cleanup
+
+- `medication-abortion-information/index.html`: removed a short introductory set of repeated H2 sections that duplicated the more detailed sections later in the same article. Preserved the local-country links, detailed Arabic explanations, warning content, WHO source link, canonical URL, and all existing assets and site UI.
+- No URL, canonical, robots, sitemap, DNS, production branch, or deployment changes were made.
