@@ -12,6 +12,10 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
+# OpenAI crawler for model training; separate from search indexing.
+User-agent: GPTBot
+Allow: /
+
 User-agent: ChatGPT-User
 Allow: /
 
@@ -19,6 +23,10 @@ User-agent: PerplexityBot
 Allow: /
 
 User-agent: Perplexity-User
+Allow: /
+
+# Anthropic crawler and search discovery.
+User-agent: ClaudeBot
 Allow: /
 
 User-agent: Claude-SearchBot
