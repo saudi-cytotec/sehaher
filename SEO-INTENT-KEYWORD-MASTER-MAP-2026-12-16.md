@@ -392,3 +392,27 @@ The 18 city/location pages checked all use `lang="ar" dir="rtl"`, Arabic title/d
 
 - `medication-abortion-information/index.html`: removed a short introductory set of repeated H2 sections that duplicated the more detailed sections later in the same article. Preserved the local-country links, detailed Arabic explanations, warning content, WHO source link, canonical URL, and all existing assets and site UI.
 - No URL, canonical, robots, sitemap, DNS, production branch, or deployment changes were made.
+
+
+## Country search-intent implementation review — 2026-12-16
+
+The six existing country pages are the sole country-level owners for neutral medical and regulatory information. Their title and meta description now use a consistent country-specific informational framing around the broad query family **أدوية إجهاض الحمل في [الدولة]**. The pages remain about medicine identity, safety, local regulatory authorities, registration checks, and official information—not purchasing or obtaining medicines.
+
+| Country | Sole country owner | Country-level informational phrase | Supporting scope |
+|---|---|---|---|
+| السعودية | `/cytotec-saudi-arabia/` | أدوية إجهاض الحمل في السعودية؛ معلومات سايتوتك وميزوبروستول | Saudi regulatory/official verification, product information and safety |
+| الإمارات | `/cytotec-uae/` | أدوية إجهاض الحمل في الإمارات؛ معلومات سايتوتك وميزوبروستول | UAE health authorities, product information and safety |
+| الكويت | `/cytotec-kuwait/` | أدوية إجهاض الحمل في الكويت؛ التسجيل والمصادر الرسمية | Kuwait MOH registration and official verification |
+| البحرين | `/cytotec-bahrain/` | أدوية إجهاض الحمل في البحرين؛ التسجيل والمصادر الرسمية | NHRA and local regulatory verification |
+| قطر | `/cytotec-qatar/` | أدوية إجهاض الحمل في قطر؛ الجهات الصحية والمعلومات الرسمية | MoPH, pharmacy regulation and official verification |
+| عُمان | `/cytotec-oman/` | أدوية إجهاض الحمل في عُمان؛ مركز سلامة الدواء والمصادر الرسمية | Drug Safety Center and official verification |
+
+### Exact phrase handling and boundaries
+
+- The phrase family `أدوية إجهاض الحمل في [الدولة]` is treated only as a request for neutral medical/regulatory information on the existing country owner.
+- The wording `حبوب إجهاض الحمل في [الدولة]` may be acknowledged only in an explanatory medical-information context; do not build a page, title, CTA, or funnel that helps purchase, source, locate stock, arrange delivery, or bypass prescription controls.
+- Variants such as `سايتوتك`, `سايتوتيك`, and `Cytotec` remain synonyms on the same country owner. Do not create separate spelling-variant URLs.
+- City modifiers (Riyadh, Jeddah, Makkah, Madinah, Dubai, Abu Dhabi, Sharjah, Kuwait City, Manama, Doha, Muscat, and others) remain served by the matching country page unless a distinct, verified local healthcare-information need is demonstrated. No doorway pages.
+- No price, stock, sales, WhatsApp, delivery, or without-prescription keyword targeting was added. Existing commercial UI and contact elements were not edited in this metadata pass.
+- No URL, canonical, robots, sitemap, image, button, WhatsApp number/link, or price content was changed. No production deployment.
+
