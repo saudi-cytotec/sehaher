@@ -1,0 +1,153 @@
+# SehaHer — Master Keyword & Search-Intent Map
+**Date:** 2026-12-16  
+**Branch:** review/nahdi-neutral-content-2026-12-16  
+**Status:** Review deliverable only. No production merge or deployment.
+
+## Executive decision
+
+The site already has six country information hubs, a Gulf hub, two broad medication-information URLs, several medicine-specific pages, pharmacy-service pages, and legacy city folders. The correct next step is not to multiply URLs for every spelling, country, and city. It is to assign one owner URL to each distinct *safe informational intent*, consolidate synonyms inside that page, and keep local pages only when they contain verifiable local information that is genuinely different.
+
+This map deliberately excludes optimization that would help users procure, buy, source, or bypass prescription controls for abortion medicines. Search phrases with transactional intent may be monitored as risk/intent signals, but they must not be turned into sales funnels, WhatsApp purchase CTAs, stock claims, or city doorway pages. The content scope is neutral medical education, medicine identity and safety, official registration/prescription information, and access to licensed care.
+
+## 1. Current architecture observed
+
+### Core URLs in sitemap
+- `/` — site entry point / women's-health information hub.
+- `/gulf-medication-information/` — Gulf-wide regulatory-information index.
+- `/cytotec/` — Cytotec brand identity and general medicine information.
+- `/misoprostol/` — Misoprostol active-ingredient owner.
+- `/misoprostol-medical-information/` — secondary Misoprostol page; overlap review required.
+- `/cytotec-vs-misoprostol/` — brand-vs-active-ingredient distinction.
+- `/pregnancy-termination-medications/` — broad medication-information guide.
+- `/medication-abortion-information/` — overlapping broad medical overview; query-level review required.
+- `/mifepristone/` — Mifepristone information.
+- `/cytotec-uses/`, `/cytotec-safety/`, `/cytotec-side-effects/`, `/cytotec-pregnancy/`, `/cytotec-200/`, `/cytotec-and-ectopic-pregnancy/` — supporting medical subtopics.
+- `/cytotec-prescription-status/` — prescription/regulatory information.
+- `/medicine-authenticity-and-safety/` — authenticity and medicine-safety checks.
+- `/cytotec-price-availability/` — currently transactional in wording and CTA; must not become a procurement path for restricted medicines. Reframe only after regulatory review.
+- `/cytotec-saudi-arabia/`, `/cytotec-uae/`, `/cytotec-kuwait/`, `/cytotec-bahrain/`, `/cytotec-qatar/`, `/cytotec-oman/` — six country hubs.
+- `/pharmacy-services/` and country subpages — separate service/organization information; do not let these compete for medicine-information queries.
+- `/articles/` and individual articles — supporting editorial content.
+- Pregnancy education URLs — separate topic cluster; do not force-link them into every medicine page.
+
+The sitemap inspected on this branch contains the six Cytotec country URLs and does not list the old `/locations/*` URLs as indexable entries.
+
+### City folders and redirects
+The repository contains old city folders, including Riyadh, Jeddah, Makkah, Madinah, Khobar, Qassim, Qatif, Tabuk, Manama, Muscat, Kuwait City, and Sharjah. The current `_redirects` file redirects these legacy city paths to their country hubs (Saudi cities to `/cytotec-saudi-arabia/`, Abu Dhabi to `/cytotec-uae/`). The city folders therefore are not independent landing pages in the current sitemap. Keep this architecture unless a city page earns a separate purpose through verified local health-system information and a real user need.
+
+## 2. Master keyword ownership
+
+| Cluster | Primary query family / synonyms | Intent to serve | Owner URL | Supporting URLs | Decision |
+|---|---|---|---|---|---|
+| Brand identity | سايتوتك، سايتوتيك، سيتوتك، Cytotec، دواء سايتوتك | Informational: identify the brand and explain what the name refers to | `/cytotec/` | `/cytotec-vs-misoprostol/`, `/cytotec-200/` | KEEP one owner; include spelling variants naturally. Never create a separate URL for سايتوتيك. |
+| Active ingredient | ميزوبروستول، ميزوبرستول، Misoprostol، معلومات ميزوبروستول | Informational / medicine literacy | `/misoprostol/` | `/misoprostol-medical-information/` | KEEP `/misoprostol/` as primary owner. Audit secondary page for a genuinely distinct safety scope; otherwise consider a merge only after Search Console and backlink review. |
+| Brand vs ingredient | الفرق بين سايتوتك وميزوبروستول، هل سايتوتك هو ميزوبروستول | Clarification / comparison | `/cytotec-vs-misoprostol/` | `/cytotec/`, `/misoprostol/` | KEEP; do not repeat a full comparison on every page. |
+| Broad medication information | أدوية إجهاض الحمل، حبوب إجهاض الحمل، أدوية إنهاء الحمل، الإجهاض الدوائي، معلومات الأدوية | Medical information / safety, not procurement | `/pregnancy-termination-medications/` | `/medication-abortion-information/`, `/mifepristone/`, `/misoprostol/` | PROVISIONAL OWNER. Compare both broad URLs by query, content, backlinks, and canonical before any merge. Do not create a URL per synonym. |
+| Medication overview / safety context | معلومات الإجهاض الدوائي، سلامة الإجهاض الدوائي، المخاطر العامة | Medical overview and safety context | `/medication-abortion-information/` only if its distinct scope is maintained | `/pregnancy-termination-medications/`, `/cytotec-safety/` | REVIEW overlap. If no distinct audience question exists, consolidate into the broad owner after evidence review. |
+| Side effects | أضرار سايتوتك، أعراض سايتوتك، الآثار الجانبية لسايتوتك | Safety information | `/cytotec-side-effects/` | `/cytotec-safety/` | KEEP distinct only if one page is side-effects and the other is precautions/urgent warning signs; otherwise merge conceptually. |
+| Safety / warning signs | مخاطر سايتوتك، تحذيرات سايتوتك، متى أطلب المساعدة | Safety / urgent-care awareness | `/cytotec-safety/` | `/cytotec-side-effects/`, `/cytotec-and-ectopic-pregnancy/` | KEEP with clear scope; do not repeat identical warning sections everywhere. |
+| Uses / approved indications | استخدامات سايتوتك، دواعي استعمال Cytotec | Medicine information | `/cytotec-uses/` | `/cytotec/` | KEEP only with current official product-label references and clear distinction between approved and off-label use. |
+| Product strength / label | سايتوتك 200، Cytotec 200، تركيز سايتوتك | Label literacy / product identification | `/cytotec-200/` | `/cytotec/`, `/medicine-authenticity-and-safety/` | KEEP informational; no dose, regimen, or self-use instructions. |
+| Pregnancy-related safety | سايتوتك والحمل، ميزوبروستول والحمل | Medical safety | `/cytotec-pregnancy/` | `/cytotec-safety/`, `/pregnancy-termination-medications/` | KEEP if clinically reviewed and non-instructional. |
+| Ectopic pregnancy | الحمل خارج الرحم، أعراض الحمل خارج الرحم، سايتوتك والحمل خارج الرحم | Emergency awareness | `/cytotec-and-ectopic-pregnancy/` | `/pregnancy/ectopic-pregnancy-warning-signs/` | Distinguish medicine-specific misconception correction from general ectopic-pregnancy symptoms; cross-link once where useful. |
+| Authenticity | سايتوتك الأصلي، التحقق من الدواء، تسجيل الدواء، النشرة المعتمدة | Consumer safety / verification | `/medicine-authenticity-and-safety/` | Country hub, `/cytotec/` | KEEP; use official registry/leaflet links, not unsupported authenticity guarantees. |
+| Prescription and regulation | هل سايتوتك يحتاج وصفة، شروط صرف الدواء، تسجيل سايتوتك | Regulatory information | `/cytotec-prescription-status/` plus the relevant country hub | `/gulf-medication-information/` | KEEP general verification method; country-specific conclusions must live on the relevant country page and cite current official sources. |
+| Country-specific Cytotec information | سايتوتك في السعودية/الإمارات/الكويت/البحرين/قطر/عُمان; سايتوتيك في [الدولة] | Local medical/regulatory information | The matching `/cytotec-[country]/` page | `/gulf-medication-information/`, relevant medicine/safety pages | KEEP six country owners. Use synonyms in each page naturally. Each needs local authority sources, country-specific rules, and distinct content. |
+| Country-specific broad medication wording | أدوية إجهاض الحمل في [الدولة]، حبوب إجهاض الحمل في [الدولة] | Ambiguous; may be informational or transactional | No separate owner yet; direct to the appropriate country hub only for neutral regulatory/medical context | Broad guide + matching country hub | DO NOT CREATE six extra pages now. Add a carefully sourced section to the country hub only if it answers a distinct local question. Do not target buying/availability intent. |
+| City + medicine wording | سايتوتك في الرياض/جدة/مكة/المدينة/دبي/الشارقة/مسقط وغيرها | Often local/procurement intent; local medical information only if evidence exists | Country hub | City section inside country hub if genuinely useful | DO NOT CREATE doorway pages. Existing city paths redirect to country owners. |
+| Price / sale / sourcing | سعر، شراء، للبيع، متوفر، توصيل، وين ألقى، صيدلية تبيع، بدون وصفة، واتساب للطلب | Transactional/procurement | No SEO sales owner for restricted medicines | Neutral official regulatory and safety resources only | EXCLUDE from commercial SEO, CTAs, stock claims, and local procurement pages. Reassess page `/cytotec-price-availability/` for compliance and reframe as neutral verification guidance only after legal review. |
+
+## 3. Country owner matrix
+
+| Country | Existing owner | City URLs | Local content required before adding any city page |
+|---|---|---|---|
+| Saudi Arabia | `/cytotec-saudi-arabia/` | Legacy Riyadh, Jeddah, Makkah, Madinah, Dammam, Khobar, Qassim, Qatif, Tabuk, Abha, Ahsa paths redirect to country page | SFDA/MOH source material, exact local care pathways where relevant, verified facility directory, update date |
+| UAE | `/cytotec-uae/` | Abu Dhabi and Sharjah legacy paths redirect to country page | EDE plus applicable emirate health authority information; distinguish product registration from facility licensing |
+| Kuwait | `/cytotec-kuwait/` | Kuwait City legacy path redirects to country page | Current MOH/official drug-registry information and licensed-care pathways |
+| Bahrain | `/cytotec-bahrain/` | Manama legacy path redirects to country page | NHRA/MOH official information and current local pathways |
+| Qatar | `/cytotec-qatar/` | No independent city page justified from current evidence | MoPH official information and verified care pathways |
+| Oman | `/cytotec-oman/` | Muscat legacy path redirects to country page | MOH official information and verified local pathways |
+
+**Rule:** Do not use a city name as a token replacement in duplicated copy. A city page must contain information that is not already answered by its country page and must cite official local sources. Otherwise keep the city name out of a separate indexable URL.
+
+## 4. Pages with possible cannibalization or scope confusion
+
+| Pair / group | Why it overlaps | Required evidence | Current action |
+|---|---|---|---|
+| `/pregnancy-termination-medications/` vs `/medication-abortion-information/` | Both can own broad medication-abortion informational queries | GSC query-page rows, page titles/H1/body comparison, backlinks, canonical and internal links | HOLD; no redirect until evidence is checked |
+| `/misoprostol/` vs `/misoprostol-medical-information/` | Same active ingredient and similar broad informational intent | Same evidence as above | Keep first as primary; differentiate secondary as safety-only or consolidate after review |
+| `/cytotec/` vs each country Cytotec page | Shared brand definition can be repeated across country pages | Content comparison and query segmentation by country | Global page owns general identity; country pages use a short definition and focus on local regulation/sources |
+| `/cytotec-safety/` vs `/cytotec-side-effects/` | Repeated warnings may blur scope | Heading and section-level comparison | Separate safety precautions/urgent action from side-effect catalog; remove repeated blocks |
+| `/cytotec-price-availability/` vs country hubs and pharmacy-services pages | Commercial wording and CTAs appear across multiple page types | Compliance review, verified business/service facts, query intent | Do not optimize procurement; neutralize or remove sales-oriented intent after owner/legal approval |
+| `/pharmacy-services/[country]/` vs `/cytotec-[country]/` | Could both compete for country + pharmacy/medicine terms | Titles, H1s, page purpose, verified entity/service data | Pharmacy services page owns actual pharmacy/service information; Cytotec country page owns neutral medicine/regulatory education |
+
+No merge, redirect, canonical change, noindex, or sitemap deletion is authorized by this planning file. These decisions require GSC and link evidence plus owner review.
+
+## 5. Internal linking graph
+
+- Homepage → Gulf hub, six country hubs, brand/ingredient pages, broad medication information, safety and trust resources.
+- Gulf hub → six country hubs only; it should be a navigation page, not a duplicate of each country article.
+- Each country hub → `/cytotec/`, `/misoprostol/`, `/cytotec-prescription-status/`, `/medicine-authenticity-and-safety/`, and only the safety pages relevant to its content.
+- `/cytotec/` ↔ `/misoprostol/` through `/cytotec-vs-misoprostol/`; avoid repeating the full comparison.
+- Broad medication guide → relevant medicine pages and safety resources; it must not reproduce all their content.
+- Each supporting article → one best-fit owner page plus its primary source(s). FAQ answers should be concise and link to the complete owner page rather than duplicate it.
+- Pharmacy service pages → contact/service details only when factual and verified; do not use them as purchase funnels for restricted medicines.
+- All links should be ordinary crawlable HTML anchors. Every indexable page should have at least one relevant internal link.
+
+## 6. Content uniqueness specification
+
+For every page retained:
+1. Define one user question in one sentence before editing.
+2. Write a unique title, H1, introduction, and page outline.
+3. Add local facts only when the relevant official authority or licensed-care source is linked and current.
+4. Do not repeat identical FAQ blocks, generic warning paragraphs, or the same city/country paragraph across pages.
+5. Keep a short shared safety notice if needed, but do not count it as the page's unique value.
+6. Cite primary sources close to the claim; record the source owner and last-checked date.
+7. Show author/reviewer credentials only when true and documented. Never claim medical review that did not occur.
+8. Do not write to a target word count. Expand only where the user question needs explanation and evidence.
+
+## 7. Technical and governance checks
+
+- Sitemap should contain only canonical, indexable URLs that return HTTP 200; city redirect URLs should remain absent.
+- Check canonical, robots/noindex, status, redirects, internal links, and sitemap membership together before any URL change.
+- Preserve current image assets, logo, contact number, WhatsApp destinations, DNS, and existing URL slugs unless separately authorized.
+- Do not assume a GitHub commit equals a Cloudflare production deployment.
+- The current sitemap includes country and topical pages; the legacy city folders are not listed as indexable entries.
+- The current `_redirects` file confirms the legacy city redirects. Preserve them unless a separately tested and approved replacement exists.
+- Verify the current sitemap URL count from the actual XML before reporting it; historical planning files contain different counts and should not be treated as current state.
+- Search Console is required before final cannibalization decisions. The older cluster-map query sample is small and dated; it is not enough to decide merges or infer search volume.
+
+## 8. Execution order and acceptance criteria
+
+### Phase A — map and ownership (this file)
+- [x] Inspect current sitemap and legacy city redirects.
+- [x] Assign a provisional owner to each main intent cluster.
+- [x] Flag duplicate/overlapping page pairs.
+- [x] Define country and city page rules.
+
+### Phase B — evidence review (next implementation pass)
+- [ ] Export current GSC queries and page rows for the last 3 months and 28 days.
+- [ ] Compare the two broad medication pages and two Misoprostol pages by query, clicks, impressions, CTR, position, backlinks, and content similarity.
+- [ ] Verify all six country pages against current official local sources.
+- [ ] Crawl every sitemap URL for status, canonical, title, meta description, H1, word/content uniqueness, internal links, and indexability.
+- [ ] Compare each `pharmacy-services` page against its country medicine page for duplicate claims and commercial CTAs.
+
+### Phase C — approved content/technical edits
+- [ ] Rewrite only pages with a documented content gap and a unique intent.
+- [ ] Remove repeated boilerplate where it weakens page-specific value.
+- [ ] Correct internal links and breadcrumbs without changing URLs.
+- [ ] Make any canonical/redirect/noindex/sitemap change only after evidence and explicit approval.
+
+### Phase D — QA and release gate
+- [ ] Validate HTML and mobile layout.
+- [ ] Confirm no broken internal links or redirect loops.
+- [ ] Confirm sitemap/canonical/indexability consistency.
+- [ ] Review all medical and regulatory claims with a qualified reviewer.
+- [ ] Deploy only after explicit owner approval; then submit sitemap and monitor GSC.
+
+## 9. Source principles
+- Google Search Central: helpful, reliable, people-first content and additional care for health-related YMYL topics.
+- Google Search Central: crawlable links and descriptive anchor text.
+- Google Search Central: canonicalization is a hint; Google may select a different canonical when pages are substantially similar.
+
+This document is a site-architecture and content-quality plan, not medical, legal, or regulatory advice. It does not establish that any medicine is registered, available, or lawfully dispensable in any country.
