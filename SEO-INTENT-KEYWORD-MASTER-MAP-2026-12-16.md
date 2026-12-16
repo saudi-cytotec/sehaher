@@ -418,7 +418,7 @@ The six existing country pages are the sole country-level owners for neutral med
 
 
 
-## 11. Historical performance comparison — recovery baseline (2026-12-16)
+## 14. Historical performance comparison — recovery baseline (2026-12-16)
 
 ### Search Console benchmark
 Source: connected Google Search Console property `sc-domain:sehaher.com`; Web search type; finalized data. The available high-visibility window begins on 2026-08-19.
@@ -461,3 +461,44 @@ The accessible comparison snapshot at commit `46a4c7e` (November 2026 reference,
 - The high-visibility period starts on August 19 in the available daily series; no inference is made about August 1–18.
 - A crawler or code diff cannot prove the cause of ranking loss. Exact production deployment dates, server logs, historical URL status, index coverage, and query/page changes are still needed.
 - No merge or production deployment is performed by this branch update.
+
+### Landing-page evidence and legacy URL status checked on 2026-12-16
+
+The August 19–31 page breakdown is especially useful for recovery planning:
+
+| August landing URL | Clicks | Impressions | Current Search Console inspection | Interpretation / next action |
+|---|---:|---:|---|---|
+| /articles/art-1787608290963 | 12 | 40 | Page with redirect → /cytotec-saudi-arabia/ | Preserve the existing relevant country redirect; no new action |
+| /articles/art-1787406335293 | 8 | 53 | Page with redirect → /saudi-arabia/abortion-medications | Destination is outside current sitemap; inspect destination before any change |
+| /articles/art-1787162759904 | 5 | 21 | Not found (404) | Old query sample is mainly Saudi product wording; recover only after old content is identified |
+| /articles/art-1787267412626 | 3 | 14 | Page with redirect → /cytotec-saudi-arabia/ | Existing relevant country redirect |
+| /articles/art-1787167237782 | 2 | 39 | Not found (404) | Mixed UAE/Saudi product wording; inspect old source before redirect |
+| /articles/art-1787639358807 | 2 | 21 | Crawled — currently not indexed | Do not create a duplicate replacement without reading old content |
+| /articles/art-1787299480443 | 1 | 54 | Not found (404) | Queries included administration/method wording; do not redirect to instructional content; review old content and map only to neutral safety information if justified |
+| /articles/art-1787339259946 | 1 | 61 | Not found (404) | City/product search wording; no city doorway replacement |
+| /articles/art-1787438833866 | 0 | 79 | Not found (404) | Query included a Misoprostol safety question; likely candidate for neutral ingredient information, pending old-content verification |
+| /articles/art-1787439126574 | 0 | 30 | Not found (404) | City query family; no new city page |
+
+The two highest-click legacy pages account for 20 of the 26 clicks in the August 19–31 window (12 + 8). Several additional 404 URLs received impressions. This is a more concrete recovery lead than adding many new city pages.
+
+**Redirect gate:** Do not add blanket redirects for /articles/art-*. First recover each page's original content/title and verify whether its intent maps to one current canonical URL. Only then add a one-to-one 301 where the destination is genuinely equivalent or a clearly relevant safe successor. Do not redirect transactional or self-use queries into purchase CTAs or dosing instructions.
+
+### Current query ownership warning
+
+During 2026-10-01 through 2026-12-13, Search Console associated broad queries such as ادويه الاجهاض, حبوب اجهاض, حبوب اسقاط, and حبوب الاجهاض with /mifepristone/. The page's title/H1 are currently ingredient-specific, but its broader sections and internal links may be contributing to query ambiguity. Keep /mifepristone/ focused on the active ingredient and its medicine literacy; keep the broad informational owner at /pregnancy-termination-medications/. Do not alter canonical or redirect until page/query and content review is complete.
+
+### New editorial owner added in this branch
+
+- /articles/herbs-and-pregnancy-risks/ owns the educational query family about herbs said to cause miscarriage and the risks of herbal products in pregnancy.
+- It links to delayed-period, home-pregnancy-test, and ectopic-pregnancy warning pages.
+- The article is evidence-based and deliberately excludes recipes, doses, preparation steps, and instructions for inducing miscarriage.
+- /articles/gestational-sac-and-fetal-sex/ remains the owner for questions about fetal sex and ultrasound; symptom-based sex prediction is explicitly not presented as medically reliable.
+- The new herbs article is added to /articles/ and sitemap.xml.
+
+### Implemented on the recovery branch
+
+- Homepage title, meta description, Open Graph site identity, structured-data names, visible H1, hero text, and footer now use the approved brand **صحة المرأة الخليجية** while retaining sehaher.com.
+- The homepage's ectopic-pregnancy card now links to the general ectopic-pregnancy warning-signs page rather than the Cytotec-specific misconception page.
+- The new herbal-risk article is added to the article library and sitemap.
+- No existing URL was deleted or renamed. No existing canonical, robots rule, legacy redirect, image file, WhatsApp destination, phone number, or Cloudflare setting was changed.
+- Changes are committed only to branch seo/gulf-womens-health-master-map-2026-12-16; they are not merged or deployed to production.
